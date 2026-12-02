@@ -1,14 +1,14 @@
 {
   "symbol": "DUOL",
   "meta": {
-    "generatedAt": "2026-12-01T11:07:20.690935+00:00",
+    "generatedAt": "2026-12-02T17:45:52.559981+00:00",
     "name": "Duolingo, Inc.",
     "currency": "USD",
     "exchange": "NMS",
     "sector": "Technology",
     "industry": "Software - Application",
-    "marketCap": 7158356992.0,
-    "peRatio": 50.241722,
+    "marketCap": 7046422528.0,
+    "peRatio": 47.265,
     "dividendYield": 0.0
   },
   "daily": [
@@ -10747,6 +10747,22 @@
       "low": 146.762,
       "close": 151.73,
       "volume": 994500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 150.09,
+      "high": 159.91,
+      "low": 149.13,
+      "close": 158.54,
+      "volume": 746100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 158.1,
+      "high": 158.1,
+      "low": 149.3298,
+      "close": 149.3574,
+      "volume": 311909
     }
   ]
 }
