@@ -1,21 +1,26 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { AddPositionForm } from "./add-position-form";
-import { PortfolioTable, type PortfolioUpdatePatch } from "./portfolio-table";
+import { PortfolioTable } from "./portfolio-table";
 import { PortfolioEquityChart } from "./portfolio-equity-chart";
+import { TransactionForm } from "./transaction-form";
+import { TransactionLedger } from "./transaction-ledger";
+import { ConfirmDialog } from "@/components/ui/confirm-dialog";
 import { Tag } from "@/components/ui/stitch";
-import type { PortfolioPosition } from "@/lib/domain/portfolio";
+import type {
+  PortfolioLedgerSummary,
+  PortfolioPosition,
+  PortfolioTransaction,
+  PortfolioTransactionInput,
+} from "@/lib/domain/portfolio";
 import {
-  addPosition,
-  getPortfolio,
-  removePosition,
-  updatePosition,
-} from "@/lib/storage/portfolio-store";
-import {
-  getPortfolioPnL,
-  type PortfolioPnL,
-} from "@/lib/quotes/portfolio-pnl";
+  addPortfolioTransaction,
+  getPortfolioLedgerSummary,
+  getPortfolioTransactions,
+  removePortfolioTransaction,
+  updatePortfolioTransaction,
+} from "@/lib/storage/portfolio-transactions-store";
+import { getPortfolioPnL, type PortfolioPnL } from "@/lib/quotes/portfolio-pnl";
 import type { QuoteSnapshotMap } from "@/lib/quotes/snapshots";
 import type { CompactDailyMap } from "@/lib/quotes/compact-daily";
 import { buildEquityCurve } from "@/lib/quotes/portfolio-equity";
@@ -27,164 +32,162 @@ interface PortfolioViewProps {
 }
 
 const EMPTY_PNL: PortfolioPnL = {
-  rows: [],
-  missing: [],
-  totalCurrentValue: 0,
-  totalCostBasis: 0,
-  totalPnL: 0,
-  totalPnLPct: 0,
-  totalDayPnL: 0,
-  totalDayPnLPct: null,
-  totalsByCurrency: {},
-  hasMixedCurrencies: false,
+  rows: [], missing: [], totalCurrentValue: 0, totalCostBasis: 0, totalPnL: 0,
+  totalPnLPct: 0, totalDayPnL: 0, totalDayPnLPct: null,
+  totalsByCurrency: {}, hasMixedCurrencies: false,
 };
+const EMPTY_LEDGER: PortfolioLedgerSummary = { positions: [], realizedByCurrency: {} };
 
-function pnlColorClass(n: number): string {
-  if (n > 0) return "text-regime-risk-on";
-  if (n < 0) return "text-regime-risk-off";
+function pnlColorClass(value: number): string {
+  if (value > 0) return "text-regime-risk-on";
+  if (value < 0) return "text-regime-risk-off";
   return "text-text-secondary";
 }
 
 export function PortfolioView({ snapshots, compactDaily }: PortfolioViewProps) {
-  const [positions, setPositions] = useState<PortfolioPosition[]>([]);
+  const [transactions, setTransactions] = useState<PortfolioTransaction[]>([]);
+  const [ledger, setLedger] = useState<PortfolioLedgerSummary>(EMPTY_LEDGER);
   const [ready, setReady] = useState(false);
-  // Equity chart starts expanded on /portfolio — users came here for detail.
   const [chartCollapsed, setChartCollapsed] = useState(false);
+  const [editing, setEditing] = useState<PortfolioTransaction | null>(null);
+  const [pendingEdit, setPendingEdit] = useState<PortfolioTransactionInput | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  function reload(nextTransactions = getPortfolioTransactions()) {
+    setTransactions(nextTransactions);
+    setLedger(getPortfolioLedgerSummary());
+  }
 
   useEffect(() => {
-    setPositions(getPortfolio());
+    reload();
     setReady(true);
   }, []);
 
+  const positions: PortfolioPosition[] = ledger.positions;
   const pnl = useMemo<PortfolioPnL>(
     () => (ready ? getPortfolioPnL(positions, snapshots) : EMPTY_PNL),
     [ready, positions, snapshots],
   );
-
   const curve = useMemo(
     () => (ready ? buildEquityCurve(positions, compactDaily) : null),
     [ready, positions, compactDaily],
   );
 
-  function handleAdd(input: { symbol: string; quantity: number; avgPrice: number }) {
-    setPositions(addPosition(input));
+  function runChange(change: () => PortfolioTransaction[], message: string): boolean {
+    try {
+      reload(change());
+      setError(null);
+      setNotice(message);
+      return true;
+    } catch (cause) {
+      setNotice(null);
+      setError(cause instanceof Error ? cause.message : "The ledger could not be updated.");
+      return false;
+    }
   }
 
-  function handleRemove(symbol: string) {
-    setPositions(removePosition(symbol));
+  function handleSubmit(input: PortfolioTransactionInput): boolean {
+    if (editing) {
+      setPendingEdit(input);
+      return true;
+    }
+    return runChange(() => addPortfolioTransaction(input), "Transaction added and portfolio results recalculated.");
   }
 
-  function handleUpdate(symbol: string, patch: PortfolioUpdatePatch) {
-    setPositions(updatePosition(symbol, patch));
-  }
-
-  if (!ready) {
-    return (
-      <div className="rounded-lg border border-border-subtle bg-surface p-card-padding font-body-compact text-body-compact text-text-secondary">
-        Loading portfolio…
-      </div>
-    );
-  }
-
+  const realized = ledger.realizedByCurrency.USD;
+  const realizedTotal = realized?.total ?? 0;
   const hasPositions = positions.length > 0;
   const hasPriced = pnl.rows.length > 0;
-  const dayPnLLabel =
-    pnl.totalDayPnLPct !== null
-      ? `${fmtMoneySigned(pnl.totalDayPnL)} (${fmtPct(pnl.totalDayPnLPct)})`
-      : fmtMoneySigned(pnl.totalDayPnL);
+  const dayPnLLabel = pnl.totalDayPnLPct !== null
+    ? `${fmtMoneySigned(pnl.totalDayPnL)} (${fmtPct(pnl.totalDayPnLPct)})`
+    : fmtMoneySigned(pnl.totalDayPnL);
+
+  if (!ready) return null;
 
   return (
-    <div className="space-y-4">
-      <AddPositionForm onAdd={handleAdd} />
+    <div className="space-y-6">
+      <TransactionForm editing={editing} onSubmit={handleSubmit} onCancelEdit={() => setEditing(null)} />
 
-      {hasPositions && hasPriced ? (
+      {notice ? <p role="status" className="rounded border border-regime-risk-on/30 bg-regime-risk-on/5 p-3 text-sm text-text-primary">{notice}</p> : null}
+      {error ? <p role="alert" className="rounded border border-regime-risk-off/30 bg-regime-risk-off/5 p-3 text-sm text-regime-risk-off">{error}</p> : null}
+
+      {transactions.length > 0 ? (
         <div className="rounded-lg border border-border-subtle bg-surface p-card-padding">
-          {pnl.hasMixedCurrencies ? (
-            <p className="mb-3 text-sm text-muted-foreground">
-              Totals are grouped by currency because no FX conversion policy is configured.
-            </p>
-          ) : null}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
             <Stat label="Current value" value={pnl.hasMixedCurrencies ? "Grouped" : fmtMoney(pnl.totalCurrentValue)} />
             <Stat label="Cost basis" value={pnl.hasMixedCurrencies ? "Grouped" : fmtMoney(pnl.totalCostBasis)} muted />
-            <Stat
-              label="Total P&L"
-              value={pnl.hasMixedCurrencies ? "Grouped" : `${fmtMoneySigned(pnl.totalPnL)} (${fmtPct(pnl.totalPnLPct)})`}
-              colorClass={pnlColorClass(pnl.totalPnL)}
-            />
-            <Stat
-              label="Day P&L"
-              value={pnl.hasMixedCurrencies ? "Grouped" : dayPnLLabel}
-              colorClass={pnlColorClass(pnl.totalDayPnL)}
-            />
+            <Stat label="Unrealized" value={pnl.hasMixedCurrencies ? "Grouped" : `${fmtMoneySigned(pnl.totalPnL)} (${fmtPct(pnl.totalPnLPct)})`} colorClass={pnlColorClass(pnl.totalPnL)} />
+            <Stat label="Realized" value={fmtMoneySigned(realizedTotal)} colorClass={pnlColorClass(realizedTotal)} />
+            <Stat label="Day P&L" value={pnl.hasMixedCurrencies ? "Grouped" : dayPnLLabel} colorClass={pnlColorClass(pnl.totalDayPnL)} />
           </div>
+          {realized ? (
+            <p className="mt-3 text-xs text-text-secondary">
+              Realized USD: sales {fmtMoneySigned(realized.tradingPnL)}, dividends {fmtMoney(realized.dividends)}, fees −{fmtMoney(realized.fees)}.
+            </p>
+          ) : null}
         </div>
       ) : null}
 
-      <PortfolioTable
-        positions={positions}
-        onRemove={handleRemove}
-        onUpdate={handleUpdate}
-        pnlRows={hasPositions ? pnl.rows : undefined}
-      />
+      <section className="space-y-3" aria-labelledby="derived-positions-heading">
+        <div>
+          <h2 id="derived-positions-heading" className="font-h2 text-h2 text-text-primary">Derived positions</h2>
+          <p className="mt-1 text-xs text-text-secondary">These holdings are calculated from the ledger and cannot be edited directly.</p>
+        </div>
+        <PortfolioTable positions={positions} pnlRows={hasPositions ? pnl.rows : undefined} />
+      </section>
 
       {hasPositions && pnl.missing.length > 0 ? (
         <div className="space-y-1">
-          <p className="font-body-compact text-body-compact text-text-secondary">
-            {pnl.missing.length} position{pnl.missing.length === 1 ? "" : "s"} without quote data
-          </p>
-          <div className="flex flex-wrap gap-1">
-            {pnl.missing.map((s) => (
-              <Tag key={s} className="font-data-mono">
-                {s}
-              </Tag>
-            ))}
-          </div>
+          <p className="text-sm text-text-secondary">{pnl.missing.length} position{pnl.missing.length === 1 ? "" : "s"} without quote data</p>
+          <div className="flex flex-wrap gap-1">{pnl.missing.map((symbol) => <Tag key={symbol} className="font-data-mono">{symbol}</Tag>)}</div>
         </div>
       ) : null}
 
-      {hasPositions && curve && curve.points.length > 0 ? (
+      {hasPositions && hasPriced && curve && curve.points.length > 0 ? (
         <div className="rounded-lg border border-border-subtle bg-surface p-card-padding">
-          <PortfolioEquityChart
-            curve={curve}
-            collapsed={chartCollapsed}
-            onToggleCollapsed={() => setChartCollapsed((v) => !v)}
-          />
+          <PortfolioEquityChart curve={curve} collapsed={chartCollapsed} onToggleCollapsed={() => setChartCollapsed((value) => !value)} />
         </div>
       ) : null}
+
+      <TransactionLedger
+        transactions={transactions}
+        onEdit={(transaction) => {
+          setEditing(transaction);
+          setNotice(null);
+          setError(null);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }}
+        onRemove={(id) => runChange(() => removePortfolioTransaction(id), "Transaction removed and portfolio results recalculated.")}
+      />
 
       <p className="text-xs text-text-secondary">
-        Stored locally under{" "}
-        <code className="rounded bg-surface-variant px-1 py-0.5 text-[10px]">portfolio_positions</code>.
-        Real P&amp;L uses last-close prices from the daily quote feed.
+        Ledger data stays in this browser and is included in Settings backups. Average cost is used for realized gains. USD is the only supported currency until an FX policy is added.
       </p>
+
+      <ConfirmDialog
+        open={editing !== null && pendingEdit !== null}
+        title="Apply these transaction changes?"
+        description="This recalculates every later position and realized result. The change is blocked if it creates an oversold position."
+        confirmLabel="Apply changes"
+        onConfirm={() => {
+          if (editing && pendingEdit) {
+            runChange(() => updatePortfolioTransaction(editing.id, pendingEdit), "Transaction updated and portfolio results recalculated.");
+          }
+          setEditing(null);
+          setPendingEdit(null);
+        }}
+        onCancel={() => setPendingEdit(null)}
+      />
     </div>
   );
 }
 
-function Stat({
-  label,
-  value,
-  colorClass,
-  muted,
-}: {
-  label: string;
-  value: string;
-  colorClass?: string;
-  muted?: boolean;
-}) {
+function Stat({ label, value, colorClass, muted }: { label: string; value: string; colorClass?: string; muted?: boolean }) {
   return (
     <div className="space-y-0.5">
-      <div className="font-label-caps text-label-caps text-text-secondary uppercase">
-        {label}
-      </div>
-      <div
-        className={`font-data-mono text-data-mono ${
-          colorClass ?? (muted ? "text-text-secondary" : "text-text-primary")
-        }`}
-      >
-        {value}
-      </div>
+      <div className="font-label-caps text-label-caps uppercase text-text-secondary">{label}</div>
+      <div className={`font-data-mono text-data-mono ${colorClass ?? (muted ? "text-text-secondary" : "text-text-primary")}`}>{value}</div>
     </div>
   );
 }

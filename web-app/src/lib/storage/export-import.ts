@@ -1,4 +1,5 @@
 import type { ResearchFileMeta } from "@/lib/domain/research-file";
+import { legacyPositionsToTransactions } from "@/lib/domain/portfolio";
 import {
   listAllFilesForBackup,
   replaceAllFilesFromBackup,
@@ -156,12 +157,22 @@ function restoreLocalValues(backup: Map<string, string | null>): void {
 /** Legacy backups update only fields they contain; omitted personal data is retained. */
 export async function applyImport(payload: ImportPayload): Promise<void> {
   if (typeof window === "undefined") throw new Error("Import is only available in the browser.");
-  const ids = DATASET_IDS.filter((id) => Object.hasOwn(payload.data, id));
+  const importedData: Partial<ExportData> = { ...payload.data };
+  // Early v2 backups predate the ledger. Convert their preserved position rows
+  // during restore so an existing device ledger cannot leak into the restored state.
+  if (
+    payload.schema === EXPORT_SCHEMA
+    && !Object.hasOwn(importedData, "portfolioTransactions")
+    && Object.hasOwn(importedData, "portfolio")
+  ) {
+    importedData.portfolioTransactions = legacyPositionsToTransactions(importedData.portfolio);
+  }
+  const ids = DATASET_IDS.filter((id) => Object.hasOwn(importedData, id));
   const localBackup = backupLocalValues(ids);
   const fileBackup = payload.schema === EXPORT_SCHEMA ? await listAllFilesForBackup() : null;
   try {
     for (const id of ids) {
-      const value = payload.data[id];
+      const value = importedData[id];
       if (value === undefined || value === null) removeKey(DATASET_REGISTRY[id].key);
       else writeJson(DATASET_REGISTRY[id].key, value);
     }

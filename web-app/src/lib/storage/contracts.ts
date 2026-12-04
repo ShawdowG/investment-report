@@ -3,7 +3,11 @@ import type {
   WatchlistPriority,
   WatchlistStatus,
 } from "@/lib/domain/watchlist";
-import type { PortfolioPosition } from "@/lib/domain/portfolio";
+import type {
+  PortfolioLedgerSummary,
+  PortfolioTransaction,
+  PortfolioTransactionInput,
+} from "@/lib/domain/portfolio";
 import type { TickerNote } from "@/lib/domain/ticker-note";
 import type { ResearchDispatch } from "@/lib/domain/research-dispatch";
 import type { Strategy } from "@/lib/domain/strategy";
@@ -42,22 +46,12 @@ export interface WatchlistRepository {
   clear(): void;
 }
 
-export interface AddPortfolioInput {
-  symbol: string;
-  quantity: number;
-  avgPrice: number;
-  platform?: string;
-}
-
-export type PortfolioPatch = Partial<
-  Pick<PortfolioPosition, "quantity" | "avgPrice" | "platform">
->;
-
-export interface PortfolioRepository {
-  list(): PortfolioPosition[];
-  add(input: AddPortfolioInput): PortfolioPosition[];
-  remove(symbol: string): PortfolioPosition[];
-  update(symbol: string, patch: PortfolioPatch): PortfolioPosition[];
+export interface PortfolioTransactionRepository {
+  list(): PortfolioTransaction[];
+  summarize(): PortfolioLedgerSummary;
+  add(input: PortfolioTransactionInput): PortfolioTransaction[];
+  remove(id: string): PortfolioTransaction[];
+  update(id: string, input: PortfolioTransactionInput): PortfolioTransaction[];
   clear(): void;
 }
 

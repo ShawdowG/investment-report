@@ -4,6 +4,7 @@ export const STORAGE_MIGRATION_JOURNAL_KEY = "investment_report_migration_journa
 export const DATASET_REGISTRY = {
   watchlist: { key: "watchlist_items", version: 1, defaultValue: [] },
   portfolio: { key: "portfolio_positions", version: 1, defaultValue: [] },
+  portfolioTransactions: { key: "portfolio_transactions", version: 1, defaultValue: [] },
   notes: { key: "ticker_notes", version: 1, defaultValue: {} },
   dispatches: { key: "research_dispatches", version: 1, defaultValue: [] },
   strategies: { key: "strategies", version: 1, defaultValue: [] },
