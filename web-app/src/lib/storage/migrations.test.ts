@@ -30,4 +30,27 @@ describe("local data migrations", () => {
     expect(runLocalDataMigrations(storage).ok).toBe(false);
     expect(storage.values).toEqual(before);
   });
+
+  it("creates a ledger from legacy positions and preserves the original bytes", () => {
+    const storage = new MemoryStorage();
+    const legacyRaw = JSON.stringify([{ symbol: "nvda", quantity: 4, avgPrice: 125, addedAt: "2025-01-02T12:00:00.000Z", unknown: 7 }]);
+    storage.setItem(DATASET_REGISTRY.portfolio.key, legacyRaw);
+
+    const result = runLocalDataMigrations(storage);
+
+    expect(result.ok).toBe(true);
+    expect(storage.getItem(DATASET_REGISTRY.portfolio.key)).toBe(legacyRaw);
+    expect(JSON.parse(storage.getItem(DATASET_REGISTRY.portfolioTransactions.key)!)).toEqual([
+      expect.objectContaining({ type: "buy", symbol: "NVDA", quantity: 4, price: 125, currency: "USD", date: "2025-01-02" }),
+    ]);
+  });
+
+  it("does not overwrite an existing ledger during migration", () => {
+    const storage = new MemoryStorage();
+    const ledger = [{ id: "keep", type: "fee", amount: 2, currency: "USD", date: "2026-01-01", createdAt: "2026-01-01T00:00:00Z" }];
+    storage.setItem(DATASET_REGISTRY.portfolio.key, JSON.stringify([{ symbol: "NVDA", quantity: 4, avgPrice: 125 }]));
+    storage.setItem(DATASET_REGISTRY.portfolioTransactions.key, JSON.stringify(ledger));
+    runLocalDataMigrations(storage);
+    expect(JSON.parse(storage.getItem(DATASET_REGISTRY.portfolioTransactions.key)!)).toEqual(ledger);
+  });
 });
