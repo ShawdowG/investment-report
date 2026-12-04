@@ -1,7 +1,7 @@
 {
   "symbol": "TSLA",
   "meta": {
-    "generatedAt": "2026-12-03T21:43:55.588761+00:00",
+    "generatedAt": "2026-12-04T11:12:02.731480+00:00",
     "name": "Tesla, Inc.",
     "currency": "USD",
     "exchange": "NMS",
@@ -20110,11 +20110,11 @@
     },
     {
       "date": "2026-12-03",
-      "open": 420.0625,
-      "high": 430.495,
+      "open": 420.07,
+      "high": 430.5,
       "low": 418.08,
       "close": 424.76,
-      "volume": 23434829
+      "volume": 24901600
     }
   ]
 }

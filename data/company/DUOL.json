@@ -1,6 +1,6 @@
 {
   "symbol": "DUOL",
-  "generatedAt": "2026-12-03T21:43:55.588761+00:00",
+  "generatedAt": "2026-12-04T11:12:02.731480+00:00",
   "description": "Duolingo, Inc. operates as a mobile learning platform in the United States, the United Kingdom, and internationally. The company offers 250 language courses, including Spanish, English, French, German, Italian, Portuguese, Japanese, and Chinese through its Duolingo app. It also provides a digital English language proficiency assessment exam. The company was incorporated in 2011 and is headquartered in Pittsburgh, Pennsylvania.",
   "industry": "Software - Application",
   "sector": "Technology",
@@ -10,18 +10,18 @@
   "city": "Pittsburgh",
   "state": "PA",
   "metrics": {
-    "trailingPE": 51.649006,
+    "trailingPE": 50.154343,
     "forwardPE": 20.232836,
     "priceToBook": 4.959303,
-    "enterpriseToEbitda": 35.227,
+    "enterpriseToEbitda": 36.451,
     "dividendYield": 0.0,
     "payoutRatio": 0.0,
     "profitMargins": 0.12327,
     "operatingMargins": 0.12685001,
     "returnOnAssets": 0.046269998,
     "returnOnEquity": 0.104499996,
-    "beta": 1.02,
-    "trailingEps": 3.02
+    "beta": 0.961,
+    "trailingEps": 3.11
   },
   "analyst": {
     "recommendationMean": 2.625,

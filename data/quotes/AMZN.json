@@ -1,7 +1,7 @@
 {
   "symbol": "AMZN",
   "meta": {
-    "generatedAt": "2026-12-03T21:43:55.588761+00:00",
+    "generatedAt": "2026-12-04T11:12:02.731480+00:00",
     "name": "Amazon.com, Inc.",
     "currency": "USD",
     "exchange": "NMS",
@@ -20110,11 +20110,11 @@
     },
     {
       "date": "2026-12-03",
-      "open": 258.15,
+      "open": 258.13,
       "high": 260.96,
-      "low": 255.176,
+      "low": 255.18,
       "close": 258.78,
-      "volume": 34303655
+      "volume": 34695800
     }
   ]
 }
