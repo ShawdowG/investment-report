@@ -1,14 +1,14 @@
 {
   "symbol": "AMZN",
   "meta": {
-    "generatedAt": "2026-12-04T11:12:02.731480+00:00",
+    "generatedAt": "2026-12-05T03:46:17.972273+00:00",
     "name": "Amazon.com, Inc.",
     "currency": "USD",
     "exchange": "NMS",
     "sector": "Consumer Cyclical",
     "industry": "Internet Retail",
-    "marketCap": 2798223884288.0,
-    "peRatio": 20.919968,
+    "marketCap": 2752159940608.0,
+    "peRatio": 20.575586,
     "dividendYield": 0.0
   },
   "daily": [
@@ -20114,7 +20114,15 @@
       "high": 260.96,
       "low": 255.18,
       "close": 258.78,
-      "volume": 34695800
+      "volume": 34739100
+    },
+    {
+      "date": "2026-12-04",
+      "open": 255.93,
+      "high": 259.43,
+      "low": 252.33,
+      "close": 254.52,
+      "volume": 37632700
     }
   ]
 }
