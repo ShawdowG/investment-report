@@ -1,6 +1,6 @@
 {
   "symbol": "RDDT",
-  "generatedAt": "2026-12-05T03:46:17.972273+00:00",
+  "generatedAt": "2026-12-08T07:50:33.877567+00:00",
   "description": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.",
   "industry": "Internet Content & Information",
   "sector": "Communication Services",
@@ -10,10 +10,10 @@
   "city": "San Francisco",
   "state": "CA",
   "metrics": {
-    "trailingPE": 19.87551,
-    "forwardPE": 10.701738,
-    "priceToBook": 5.2509837,
-    "enterpriseToEbitda": 17.086,
+    "trailingPE": 19.708162,
+    "forwardPE": 10.611632,
+    "priceToBook": 5.206772,
+    "enterpriseToEbitda": 16.915,
     "dividendYield": 0.0,
     "payoutRatio": 0.0,
     "profitMargins": 0.32105,
@@ -24,8 +24,8 @@
     "trailingEps": 4.9
   },
   "analyst": {
-    "recommendationMean": 2.21875,
-    "targetMeanPrice": 146.73793
+    "recommendationMean": 2.15625,
+    "targetMeanPrice": 144.9538
   },
   "calendar": {
     "earningsDate": "2027-02-04",
@@ -34,16 +34,16 @@
   "news": [],
   "financials": {
     "revenue": {
-      "latestAnnual": 2202506000.0,
-      "latestAnnualDate": "2025-12-31",
-      "yoyPct": 69.39682588514889,
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
       "cagr5y": null
     },
     "operatingMargin": {
-      "latest": 0.20067323312626617,
-      "fiveYearHigh": 0.20067323312626617,
-      "fiveYearLow": -0.43113816667371685,
-      "trend": "expanding"
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
     },
     "freeCashFlow": {
       "latestAnnual": 684169000.0,

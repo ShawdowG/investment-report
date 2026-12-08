@@ -1,6 +1,6 @@
 {
   "symbol": "NVDA",
-  "generatedAt": "2026-12-05T03:46:17.972273+00:00",
+  "generatedAt": "2026-12-08T07:50:33.877567+00:00",
   "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
   "industry": "Semiconductors",
   "sector": "Technology",
@@ -10,11 +10,11 @@
   "city": "Santa Clara",
   "state": "CA",
   "metrics": {
-    "trailingPE": 14.909774,
-    "forwardPE": 8.359389,
-    "priceToBook": 12.548364,
-    "enterpriseToEbitda": 13.509,
-    "dividendYield": 0.66,
+    "trailingPE": 14.056927,
+    "forwardPE": 7.881228,
+    "priceToBook": 11.83059,
+    "enterpriseToEbitda": 12.723,
+    "dividendYield": 0.76,
     "payoutRatio": 0.0354,
     "profitMargins": 0.62535,
     "operatingMargins": 0.66082,
@@ -25,8 +25,8 @@
     "exDividendDate": "2026-12-02"
   },
   "analyst": {
-    "recommendationMean": 1.66667,
-    "targetMeanPrice": 239.10759
+    "recommendationMean": 1.67188,
+    "targetMeanPrice": 236.59035
   },
   "calendar": {
     "earningsDate": "2027-02-24",
@@ -35,16 +35,16 @@
   "news": [],
   "financials": {
     "revenue": {
-      "latestAnnual": 215938000000.0,
-      "latestAnnualDate": "2026-01-31",
-      "yoyPct": 65.4735357900948,
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
       "cagr5y": null
     },
     "operatingMargin": {
-      "latest": 0.6038168363141272,
-      "fiveYearHigh": 0.6241752683969747,
-      "fiveYearLow": 0.20675465262845702,
-      "trend": "stable"
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
     },
     "freeCashFlow": {
       "latestAnnual": 96676000000.0,

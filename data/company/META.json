@@ -1,6 +1,6 @@
 {
   "symbol": "META",
-  "generatedAt": "2026-12-05T03:46:17.972273+00:00",
+  "generatedAt": "2026-12-08T07:50:33.877567+00:00",
   "description": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used by people and businesses to communicate and transact. The RL segment provides virtual and augmented reality products, including consumer hardware, software, and content that help people feel connected, as well as Meta Quest devices that enable social experiences across gaming, fitness, entertainment, and more. The segment also includes wearables such as AI glasses like Ray Ban Meta and Oakley Meta glasses; and the Meta Ray Ban Display, which combines AI glasses with an integrated lens display an...",
   "industry": "Internet Content & Information",
   "sector": "Communication Services",
@@ -10,19 +10,19 @@
   "city": "Menlo Park",
   "state": "CA",
   "metrics": {
-    "trailingPE": 21.347664,
-    "forwardPE": 17.538815,
-    "priceToBook": 5.8714237,
-    "enterpriseToEbitda": 14.045,
-    "dividendYield": 0.33,
+    "trailingPE": 21.464863,
+    "forwardPE": 18.296877,
+    "priceToBook": 6.105079,
+    "enterpriseToEbitda": 14.592,
+    "dividendYield": 0.32,
     "payoutRatio": 0.0716,
     "profitMargins": 0.31145,
     "operatingMargins": 0.37777,
     "returnOnAssets": 0.14577,
     "returnOnEquity": 0.32264,
     "beta": 1.258,
-    "trailingEps": 29.31,
-    "exDividendDate": "2026-09-21"
+    "trailingEps": 30.31,
+    "exDividendDate": "2026-12-14"
   },
   "analyst": {
     "recommendationMean": 1.40323,
@@ -35,16 +35,16 @@
   "news": [],
   "financials": {
     "revenue": {
-      "latestAnnual": 200966000000.0,
-      "latestAnnualDate": "2025-12-31",
-      "yoyPct": 22.16703849824621,
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
       "cagr5y": null
     },
     "operatingMargin": {
-      "latest": 0.41437855159579234,
-      "fiveYearHigh": 0.42176035404040096,
-      "fiveYearLow": 0.24821411726367604,
-      "trend": "expanding"
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
     },
     "freeCashFlow": {
       "latestAnnual": 46109000000.0,
