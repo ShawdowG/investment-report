@@ -1,36 +1,34 @@
 {
   "symbol": "ADBE",
-  "generatedAt": "2026-12-09T07:01:19.325875+00:00",
+  "generatedAt": "2026-12-10T10:42:12.374138+00:00",
   "description": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equi...",
   "industry": "Software - Application",
   "sector": "Technology",
   "country": "United States",
   "website": "https://www.adobe.com",
-  "employees": 31360,
   "city": "San Jose",
   "state": "CA",
   "metrics": {
-    "trailingPE": 12.001089,
-    "forwardPE": 7.991902,
-    "priceToBook": 7.3314056,
-    "enterpriseToEbitda": 8.772,
+    "trailingPE": 12.31361,
+    "forwardPE": 6.730927,
+    "priceToBook": 6.916609,
+    "enterpriseToEbitda": 7.951,
     "dividendYield": 0.0,
     "payoutRatio": 0.0,
-    "profitMargins": 0.28048,
-    "operatingMargins": 0.36323002,
-    "returnOnAssets": 0.20075001,
-    "returnOnEquity": 0.61902,
-    "beta": 1.394,
-    "trailingEps": 18.38,
+    "profitMargins": 0.27374,
+    "operatingMargins": 0.35388002,
+    "returnOnAssets": 0.19479999,
+    "returnOnEquity": 0.61327,
+    "trailingEps": 16.9,
     "exDividendDate": "2005-03-24"
   },
   "analyst": {
-    "recommendationMean": 2.97436,
-    "targetMeanPrice": 262.51575
+    "recommendationMean": 2.97368,
+    "targetMeanPrice": 246.12563
   },
   "calendar": {
-    "earningsDate": "2026-12-09",
-    "lastFiscalYearEnd": "2025-11-28"
+    "earningsDate": "2027-03-11",
+    "lastFiscalYearEnd": "2026-11-27"
   },
   "news": [],
   "financials": {
