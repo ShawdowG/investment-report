@@ -1,6 +1,6 @@
 {
   "symbol": "MA",
-  "generatedAt": "2026-12-10T10:42:12.374138+00:00",
+  "generatedAt": "2026-12-11T11:43:53.071922+00:00",
   "description": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting an...",
   "industry": "Credit Services",
   "sector": "Financial Services",
@@ -10,11 +10,11 @@
   "city": "Purchase",
   "state": "NY",
   "metrics": {
-    "trailingPE": 35.410778,
-    "forwardPE": 29.217283,
-    "priceToBook": 87.395065,
-    "enterpriseToEbitda": 26.184,
-    "dividendYield": 0.59,
+    "trailingPE": 34.71167,
+    "forwardPE": 28.64045,
+    "priceToBook": 85.66964,
+    "enterpriseToEbitda": 25.678,
+    "dividendYield": 0.6,
     "payoutRatio": 0.17629999,
     "profitMargins": 0.46732,
     "operatingMargins": 0.60069,
@@ -26,7 +26,7 @@
   },
   "analyst": {
     "recommendationMean": 1.46512,
-    "targetMeanPrice": 731.58374
+    "targetMeanPrice": 732.20874
   },
   "calendar": {
     "earningsDate": "2027-01-28",
