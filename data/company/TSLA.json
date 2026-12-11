@@ -1,0 +1,60 @@
+{
+  "symbol": "TSLA",
+  "generatedAt": "2026-12-11T11:43:53.071922+00:00",
+  "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof;...",
+  "industry": "Auto Manufacturers",
+  "sector": "Consumer Cyclical",
+  "country": "United States",
+  "website": "https://www.tesla.com",
+  "employees": 134785,
+  "city": "Austin",
+  "state": "TX",
+  "metrics": {
+    "trailingPE": 386.52222,
+    "forwardPE": 160.67973,
+    "priceToBook": 15.400656,
+    "enterpriseToEbitda": 131.662,
+    "dividendYield": 0.0,
+    "payoutRatio": 0.0,
+    "profitMargins": 0.031070001,
+    "operatingMargins": 0.03403,
+    "returnOnAssets": 0.01512,
+    "returnOnEquity": 0.03844,
+    "beta": 1.713,
+    "trailingEps": 0.9
+  },
+  "analyst": {
+    "recommendationMean": 2.32609,
+    "targetMeanPrice": 409.7393
+  },
+  "calendar": {
+    "earningsDate": "2027-01-27",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
+    },
+    "freeCashFlow": {
+      "latestAnnual": 6220000000.0,
+      "fiveYearAvg": 5427500000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 14719000000.0,
+      "totalCash": 16513000000.0,
+      "netCash": 1794000000.0,
+      "currentRatio": 2.1644068865485275
+    }
+  }
+}

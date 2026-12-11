@@ -5,8 +5,9 @@ on:
     branches: [main]
     paths:
       - "web-app/**"
-      - "data/search-index.json"
-      - "reports/daily/**"
+      - "data/quotes/**"
+      - "data/company/**"
+      - ".github/workflows/web-app-production.yml"
   workflow_dispatch:
 
 jobs:
@@ -22,27 +23,15 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version-file: ".nvmrc"
           cache: "npm"
           cache-dependency-path: web-app/package-lock.json
 
       - name: Install dependencies
         run: npm ci
 
-      - name: TypeScript check
-        run: npx tsc --noEmit
-
-      - name: Next.js static export
-        run: npm run build
-        env:
-          NODE_ENV: production
-
-      - name: Create Pages project (first run only)
-        run: npx wrangler pages project create investment-report-app --production-branch main
-        continue-on-error: true
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Quality gate and static export
+        run: npm run check
 
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy out --project-name investment-report-app --commit-dirty=true

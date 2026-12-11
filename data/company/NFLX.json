@@ -1,0 +1,60 @@
+{
+  "symbol": "NFLX",
+  "generatedAt": "2026-12-11T11:43:53.071922+00:00",
+  "description": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+  "industry": "Entertainment",
+  "sector": "Communication Services",
+  "country": "United States",
+  "website": "https://www.netflix.com",
+  "employees": 16000,
+  "city": "Los Gatos",
+  "state": "CA",
+  "metrics": {
+    "trailingPE": 17.33815,
+    "forwardPE": 15.944101,
+    "priceToBook": 8.411386,
+    "enterpriseToEbitda": 16.021,
+    "dividendYield": 0.0,
+    "payoutRatio": 0.0,
+    "profitMargins": 0.29691,
+    "operatingMargins": 0.31296,
+    "returnOnAssets": 0.17124,
+    "returnOnEquity": 0.53463,
+    "beta": 1.59,
+    "trailingEps": 3.46
+  },
+  "analyst": {
+    "recommendationMean": 1.94231,
+    "targetMeanPrice": 84.10455
+  },
+  "calendar": {
+    "earningsDate": "2027-01-19",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
+    },
+    "freeCashFlow": {
+      "latestAnnual": 9461053000.0,
+      "fiveYearAvg": 6231789000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 14462836000.0,
+      "totalCash": 9033681000.0,
+      "netCash": -5429155000.0,
+      "currentRatio": 1.185709316059751
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "symbol": "V",
+  "generatedAt": "2026-12-11T11:43:53.071922+00:00",
+  "description": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
+  "industry": "Credit Services",
+  "sector": "Financial Services",
+  "country": "United States",
+  "website": "https://corporate.visa.com",
+  "employees": 34800,
+  "city": "San Francisco",
+  "state": "CA",
+  "metrics": {
+    "trailingPE": 34.943996,
+    "forwardPE": 25.116684,
+    "priceToBook": 22.461002,
+    "enterpriseToEbitda": 25.058,
+    "dividendYield": 0.72,
+    "payoutRatio": 0.2175,
+    "profitMargins": 0.51203996,
+    "operatingMargins": 0.66306996,
+    "returnOnAssets": 0.19613001,
+    "returnOnEquity": 0.63507,
+    "beta": 0.768,
+    "trailingEps": 12.32,
+    "exDividendDate": "2026-11-10"
+  },
+  "analyst": {
+    "recommendationMean": 1.47619,
+    "targetMeanPrice": 458.28842
+  },
+  "calendar": {
+    "earningsDate": "2027-01-26",
+    "lastFiscalYearEnd": "2026-09-30"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
+    },
+    "freeCashFlow": {
+      "latestAnnual": 22057000000.0,
+      "fiveYearAvg": 20505750000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 22071000000.0,
+      "totalCash": 12938000000.0,
+      "netCash": -9133000000.0,
+      "currentRatio": 0.9651133341775358
+    }
+  }
+}
