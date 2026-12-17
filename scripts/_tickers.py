@@ -38,6 +38,19 @@ TICKERS = [
     "RDDT",
     # Healthcare
     "NVO",
+    # Additional US and Nordic listings
+    "GOOGL",
+    "QBTS",
+    "FIG",
+    "INTC",
+    "KIT.OL",
+    "KOG.OL",
+    "KMAR.OL",
+    "NOVO-B.CO",
+    "ORCL",
+    "RGTI",
+    "NOW",
+    "SBNOR.OL",
 ]
 
 # Macro indicators — fetched only by intraday snapshot, not daily quotes
@@ -70,5 +83,17 @@ NAMES = {
     "MA": "Mastercard",
     "NFLX": "Netflix",
     "RDDT": "Reddit",
-    "NVO": "Novo Nordisk",
+    "NVO": "Novo Nordisk ADR",
+    "GOOGL": "Alphabet Class A",
+    "QBTS": "D-Wave Quantum",
+    "FIG": "Figma",
+    "INTC": "Intel",
+    "KIT.OL": "Kitron",
+    "KOG.OL": "Kongsberg Gruppen",
+    "KMAR.OL": "Kongsberg Maritime",
+    "NOVO-B.CO": "Novo Nordisk Class B",
+    "ORCL": "Oracle",
+    "RGTI": "Rigetti Computing",
+    "NOW": "ServiceNow",
+    "SBNOR.OL": "Sparebanken Norge",
 }
