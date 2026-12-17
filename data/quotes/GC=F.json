@@ -1,7 +1,7 @@
 {
   "symbol": "GC=F",
   "meta": {
-    "generatedAt": "2026-12-16T09:56:36.996724+00:00",
+    "generatedAt": "2026-12-17T02:43:27.686092+00:00",
     "name": "Gold Feb 27",
     "currency": "USD",
     "exchange": "CMX"
@@ -20117,15 +20117,15 @@
       "high": 3748.2,
       "low": 3673.3,
       "close": 3738.1001,
-      "volume": 97628
+      "volume": 101221
     },
     {
       "date": "2026-12-16",
-      "open": 3725.0,
-      "high": 3727.2,
-      "low": 3667.7,
-      "close": 3678.8,
-      "volume": 36367
+      "open": 3675.7,
+      "high": 3703.8999,
+      "low": 3671.0,
+      "close": 3696.2,
+      "volume": 14384
     }
   ]
 }

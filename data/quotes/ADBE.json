@@ -1,25 +1,17 @@
 {
   "symbol": "ADBE",
   "meta": {
-    "generatedAt": "2026-12-16T09:56:36.996724+00:00",
+    "generatedAt": "2026-12-17T02:43:27.686092+00:00",
     "name": "Adobe Inc.",
     "currency": "USD",
     "exchange": "NMS",
     "sector": "Technology",
     "industry": "Software - Application",
-    "marketCap": 77108305920.0,
-    "peRatio": 10.844006,
+    "marketCap": 78338179072.0,
+    "peRatio": 11.397509,
     "dividendYield": 0.0
   },
   "daily": [
-    {
-      "date": "2016-12-16",
-      "open": 107.8,
-      "high": 107.8,
-      "low": 101.91,
-      "close": 103.55,
-      "volume": 8949400
-    },
     {
       "date": "2016-12-19",
       "open": 103.57,
@@ -20099,6 +20091,22 @@
       "low": 204.1,
       "close": 204.93,
       "volume": 5184200
+    },
+    {
+      "date": "2026-12-15",
+      "open": 202.45,
+      "high": 203.9,
+      "low": 197.16,
+      "close": 198.12,
+      "volume": 7071800
+    },
+    {
+      "date": "2026-12-16",
+      "open": 196.2,
+      "high": 201.85,
+      "low": 194.89,
+      "close": 201.28,
+      "volume": 5247300
     }
   ]
 }
