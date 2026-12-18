@@ -1,6 +1,6 @@
 {
   "symbol": "LMT",
-  "generatedAt": "2026-12-17T02:43:27.686092+00:00",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
   "description": "Lockheed Martin Corporation, an aerospace and defense company, engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services in the United States, Europe, Asia, the Middle East, and internationally. The company operates through four segments: Aeronautics; Missiles and Fire Control (MFC); Rotary and Mission Systems (RMS); and Space. The Aeronautics segment offers combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment provides air and missile defense systems; tactical missiles and precision strike weapon systems; logistics; fire control systems; mission operations support, readiness, engineering support, and integration services; and ground vehicles. The RMS segment offers military and commercial helicopters, surface ships, sea- and land-based missile defense systems, radar and laser systems, sea- and air-based mission and combat systems, command and control mission solutions, cyber solutions, simulation and training solutions, and services and support for surface ships. The Space segment provides satellites; space transportation systems; strategic, advanced strike, and defensive systems; and classified systems and services in support of national security systems. This segment also provides network-enabled situational awareness; and integrates space and ground global systems to help its customers gather, analyze, and securely distribute critical intelligence data....",
   "industry": "Aerospace & Defense",
   "sector": "Industrials",
@@ -10,18 +10,18 @@
   "city": "Bethesda",
   "state": "MD",
   "metrics": {
-    "trailingPE": 21.308033,
-    "forwardPE": 17.348694,
-    "priceToBook": 13.217682,
-    "enterpriseToEbitda": 15.026,
-    "dividendYield": 2.36,
+    "trailingPE": 20.690697,
+    "forwardPE": 17.479193,
+    "priceToBook": 13.317106,
+    "enterpriseToEbitda": 15.128,
+    "dividendYield": 2.49,
     "payoutRatio": 0.4901,
     "profitMargins": 0.082320005,
     "operatingMargins": 0.108260006,
     "returnOnAssets": 0.0858,
     "returnOnEquity": 0.8019,
     "beta": 0.099,
-    "trailingEps": 27.14,
+    "trailingEps": 28.16,
     "exDividendDate": "2026-12-01"
   },
   "analyst": {
@@ -35,16 +35,16 @@
   "news": [],
   "financials": {
     "revenue": {
-      "latestAnnual": null,
-      "latestAnnualDate": null,
-      "yoyPct": null,
+      "latestAnnual": 75048000000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 5.63743085173768,
       "cagr5y": null
     },
     "operatingMargin": {
-      "latest": null,
-      "fiveYearHigh": null,
-      "fiveYearLow": null,
-      "trend": null
+      "latest": 0.10301407099456347,
+      "fiveYearHigh": 0.12651551891367604,
+      "fiveYearLow": 0.09871486282955393,
+      "trend": "compressing"
     },
     "freeCashFlow": {
       "latestAnnual": 6908000000.0,

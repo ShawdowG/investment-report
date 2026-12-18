@@ -1,0 +1,60 @@
+{
+  "symbol": "NOW",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the North America, Brazil, Europe, the Middle East and Africa, Asia Pacific, and internationally. The company provides asset management, integrated risk management, IT service management, Operational Technology management, Security Operations, strategic portfolio management, IT operations management products; customer service management product; field service management applications; and sales and order management services. It also offers human resources delivery; legal and contract operations; workplace service delivery products; app engine product; automation engine; platform privacy and security product; and source-to-pay operations. In addition, the company provides RaptorDB, a database built to manage workloads at scale; ServiceNow Impact that provides customers with software tools, guided plans, and AI-driven recommendations; customer support; and workflow data fabric. It serves government, financial services, healthcare and life science, manufacturing, Public Sector, retail, technology, and Telecom sectors through service providers and resale partners. The company has a strategic collaboration with Cohesity, Inc. to develop, operate, and safeguard autonomous AI agents and data with enterprise-grade reliability; and with ServiceNow to Advance Ai-Powered Solution for Mission-Critical Infrastructure Monitoring. The company was formerly known as Service-now.com and changed its name to ServiceNow, Inc....",
+  "industry": "Software - Application",
+  "sector": "Technology",
+  "country": "United States",
+  "website": "https://www.servicenow.com",
+  "employees": 29187,
+  "city": "Santa Clara",
+  "state": "CA",
+  "metrics": {
+    "trailingPE": 56.935253,
+    "forwardPE": 16.469692,
+    "priceToBook": 6.271992,
+    "enterpriseToEbitda": 26.568,
+    "dividendYield": 0.0,
+    "payoutRatio": 0.0,
+    "profitMargins": 0.09364,
+    "operatingMargins": 0.12753999,
+    "returnOnAssets": 0.045879997,
+    "returnOnEquity": 0.11846,
+    "beta": 1.019,
+    "trailingEps": 1.39
+  },
+  "analyst": {
+    "recommendationMean": 1.42857,
+    "targetMeanPrice": 148.69348
+  },
+  "calendar": {
+    "earningsDate": "2027-01-27",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": 13278000000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 20.88492352512746,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": 0.13737008585630367,
+      "fiveYearHigh": 0.13737008585630367,
+      "fiveYearLow": 0.04899930986887509,
+      "trend": "expanding"
+    },
+    "freeCashFlow": {
+      "latestAnnual": 4533000000.0,
+      "fiveYearAvg": 3195500000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 2403000000.0,
+      "totalCash": 3726000000.0,
+      "netCash": 1323000000.0,
+      "currentRatio": 1.0026812218711099
+    }
+  }
+}

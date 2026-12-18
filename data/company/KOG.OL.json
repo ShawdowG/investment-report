@@ -1,0 +1,60 @@
+{
+  "symbol": "KOG.OL",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "Kongsberg Gruppen ASA, together with its subsidiaries, provides high-tech systems and solutions primarily to customers in the defense markets. It operates through Kongsberg Defence & Aerospace, Kongsberg Discovery, and Other segments. The Kongsberg Defence & Aerospace segment provides various systems and services to the defence industry. It provides air defence and combat systems, sonars, and navigation for marine vessels and submarines, as well as integrated command and control systems; remote control weapon stations for land-based vehicles and marine vessels; remote tower solutions for airports; products for military tactical communication; naval strike and air-to-surface missiles; and components and services to the space industry, as well as port monitoring systems. This segment also offers lightweight composite and titanium components for F-35 combat aircraft, as well as maintenance and lifecycle services for military and civil capabilities. The Kongsberg Discovery segment offers subsea positioning and communication technologies; sustainable management technologies; and technologies that provide its customers with information about position, speed, acceleration, and heading, as well as uncrewed platforms that deliver autonomous underwater and surface vessels for research, defence, and commercial use. The Other segment focuses on digitalization within the oil and gas, and renewable energy markets. It operates primarily in Norway, Europe, North America, South America, Asia,...",
+  "industry": "Aerospace & Defense",
+  "sector": "Industrials",
+  "country": "Norway",
+  "website": "https://www.kongsberg.com",
+  "employees": 7586,
+  "city": "Kongsberg",
+  "metrics": {
+    "trailingPE": 57.990868,
+    "forwardPE": 33.082478,
+    "priceToBook": 25.193415,
+    "enterpriseToEbitda": 45.565,
+    "dividendYield": 0.56,
+    "payoutRatio": 0.33490002,
+    "profitMargins": 0.18142,
+    "operatingMargins": 0.16524,
+    "returnOnAssets": 0.05645,
+    "returnOnEquity": 0.32747,
+    "beta": 0.172,
+    "trailingEps": 6.57,
+    "exDividendDate": "2026-04-14"
+  },
+  "analyst": {
+    "recommendationMean": 2.09091,
+    "targetMeanPrice": 432.18182
+  },
+  "calendar": {
+    "earningsDate": "2027-02-11",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": 31562000000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 28.050957481337228,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": 0.14881819910018376,
+      "fiveYearHigh": 0.14881819910018376,
+      "fiveYearLow": 0.10473854667798635,
+      "trend": "expanding"
+    },
+    "freeCashFlow": {
+      "latestAnnual": 9800000000.0,
+      "fiveYearAvg": 6192500000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 5359000000.0,
+      "totalCash": 20189000000.0,
+      "netCash": 14830000000.0,
+      "currentRatio": 1.186610056363097
+    }
+  }
+}

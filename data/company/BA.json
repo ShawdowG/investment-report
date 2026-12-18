@@ -1,6 +1,6 @@
 {
   "symbol": "BA",
-  "generatedAt": "2026-12-17T02:43:27.686092+00:00",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
   "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space flight and launch systems, and services worldwide. The company operates through three segments: Commercial Airplanes; Defense, Space & Security; and Global Services. The Commercial Airplanes segment develops, produces, and markets commercial jet aircraft for passenger and cargo requirements. The Defense, Space & Security segment engages in the research, development, production, and modification of manned and unmanned military aircraft and weapons systems; strategic defense and intelligence systems, which include strategic missile and defense systems, command, control, communications, computers, intelligence, surveillance and reconnaissance, cyber and information solutions, and intelligence systems; and satellite systems, such as government and commercial satellites, and space exploration. The Global Services segment offers products and services, including supply chain and logistics management, engineering, maintenance and modifications, upgrades and conversions, spare parts, pilot and maintenance training systems and services, technical and maintenance documents, and data analytics and digital services to commercial and defense customers. The Boeing Company was incorporated in 1916 and is based in Arlington, Virginia.",
   "industry": "Aerospace & Defense",
   "sector": "Industrials",
@@ -10,17 +10,17 @@
   "city": "Arlington",
   "state": "VA",
   "metrics": {
-    "trailingPE": 15.630322,
-    "forwardPE": 72.72833,
-    "priceToBook": 18.222761,
-    "enterpriseToEbitda": 73.107,
+    "trailingPE": 15.706915,
+    "forwardPE": 73.54007,
+    "priceToBook": 18.42615,
+    "enterpriseToEbitda": 73.769,
     "dividendYield": 0.0,
     "payoutRatio": 0.0,
     "profitMargins": 0.08066,
     "operatingMargins": -0.0029199999,
     "returnOnAssets": -0.0010800001,
     "beta": 1.315,
-    "trailingEps": 9.63,
+    "trailingEps": 9.69,
     "exDividendDate": "2020-02-13"
   },
   "analyst": {
@@ -34,16 +34,16 @@
   "news": [],
   "financials": {
     "revenue": {
-      "latestAnnual": null,
-      "latestAnnualDate": null,
-      "yoyPct": null,
+      "latestAnnual": 89463000000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 34.496444517942784,
       "cagr5y": null
     },
     "operatingMargin": {
-      "latest": null,
-      "fiveYearHigh": null,
-      "fiveYearLow": null,
-      "trend": null
+      "latest": -0.06053899377396242,
+      "fiveYearHigh": -0.010553513124405481,
+      "fiveYearLow": -0.16272531833967258,
+      "trend": "stable"
     },
     "freeCashFlow": {
       "latestAnnual": -1886000000.0,

@@ -1,0 +1,55 @@
+{
+  "symbol": "KMAR.OL",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "Kongsberg Maritime ASA, along with its subsidiaries, provides products and systems for positioning and navigation, marine automation, onshore and offshore installations, merchant marine, and safety management solutions. Its products include bridge systems and control centres, deck machinery and cranes, electrical power systems, automation, digital solutions, naval, positioning, stabilisation and manoeuvring, propulsors and propulsion, tank monitoring, loading and stability, and simulation. The company also provides navigation and positioning systems, propulsion control systems, and automation and bridge systems, as well as hardware, and software and services. In addition, it provides cargo, fisheries and aquaculture, naval and coast guard, offshore oil and gas, offshore wind, passenger vessels, research, and workboats solutions. Further, it specializes in ship design; hydrodynamic research centre; engineering services; online services; and product disposal and recycling. It serves defense, maritime, oil and gas, and aerospace industries in Norway and internationally. The company was incorporated in 2025 and is headquartered in Kongsberg, Norway.",
+  "industry": "Aerospace & Defense",
+  "sector": "Industrials",
+  "country": "Norway",
+  "website": "https://www.kongsberg.com/maritime",
+  "employees": 8426,
+  "city": "Kongsberg",
+  "metrics": {
+    "trailingPE": 21.239437,
+    "forwardPE": 17.376324,
+    "priceToBook": 6.0471177,
+    "enterpriseToEbitda": 15.054,
+    "dividendYield": 0.0,
+    "payoutRatio": 0.0,
+    "profitMargins": 0.091000006,
+    "operatingMargins": 0.11387,
+    "trailingEps": 2.84
+  },
+  "analyst": {
+    "recommendationMean": 1.75,
+    "targetMeanPrice": 70.25
+  },
+  "calendar": {
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": 26922000000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 6.301824212271974,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": 0.1283337047767625,
+      "fiveYearHigh": 0.13306483455737186,
+      "fiveYearLow": 0.09159899458623356,
+      "trend": "expanding"
+    },
+    "freeCashFlow": {
+      "latestAnnual": 4299000000.0,
+      "fiveYearAvg": 2662333333.3333335,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 4347000000.0,
+      "totalCash": 861000000.0,
+      "netCash": -3486000000.0,
+      "currentRatio": 1.2334867440202242
+    }
+  }
+}

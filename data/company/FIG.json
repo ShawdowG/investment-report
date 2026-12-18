@@ -1,0 +1,58 @@
+{
+  "symbol": "FIG",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "Figma, Inc. develops and sells a collaborative, browser-based platform for designing, prototyping, building digital experiences, and subscriptions for access to its platform. The company offers Figma Design, a collaborative design tool for teams that explore ideas and gather feedback, build realistic prototypes, and streamline product development with design systems; Dev Mode to inspect designs and translate them into code without changing the design file; FigJam to define ideas, align decisions, and move work forwardall in one place; and Figma Slides, a presentation tool built for designers and their teams. It also provides Figma Draw to create expressive designs with illustration tools; Figma Buzz, which publishes brand templates to create social media assets, display ads, one-pagers, and others; Figma Sites to design, prototype, and publish; Payload CMS is an open-source, headless content management system and application framework acquired by Figma; Figma Make, an AI tool to design and prompt way to a functional prototype; Figma Weave for AI-powered media generation and editing. The company was incorporated in 2012 and is headquartered in San Francisco, California.",
+  "industry": "Software - Application",
+  "sector": "Technology",
+  "country": "United States",
+  "website": "https://www.figma.com",
+  "employees": 1886,
+  "city": "San Francisco",
+  "state": "CA",
+  "metrics": {
+    "forwardPE": 37.45786,
+    "priceToBook": 5.199307,
+    "enterpriseToEbitda": -11.773,
+    "dividendYield": 0.0,
+    "payoutRatio": 0.0,
+    "profitMargins": -0.40213,
+    "operatingMargins": -0.40535998,
+    "returnOnAssets": -0.15529001,
+    "returnOnEquity": -0.38362998,
+    "trailingEps": -0.65
+  },
+  "analyst": {
+    "recommendationMean": 2.5,
+    "targetMeanPrice": 25.31818
+  },
+  "calendar": {
+    "earningsDate": "2027-02-17",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": 1055788000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": 40.95760943430737,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": -1.2222690540146317,
+      "fiveYearHigh": -0.1454937271477636,
+      "fiveYearLow": -1.2222690540146317,
+      "trend": "compressing"
+    },
+    "freeCashFlow": {
+      "latestAnnual": 237440000.0,
+      "fiveYearAvg": 403060333.3333333,
+      "trend": "compressing"
+    },
+    "balanceSheet": {
+      "totalDebt": 58475000.0,
+      "totalCash": 403469000.0,
+      "netCash": 344994000.0,
+      "currentRatio": 2.583023452981938
+    }
+  }
+}

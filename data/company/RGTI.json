@@ -1,0 +1,57 @@
+{
+  "symbol": "RGTI",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "Rigetti Computing, Inc., through its subsidiaries, builds and operates quantum computers and the superconducting quantum processors the United States, the United Kingdom, rest of Europe, Asia, and internationally. The company offers quantum processing units (QPUs) and quantum computing systems to provide access to quantum computing systems through the cloud in the form of quantum computing as a service (QCaaS). It provides Novera, a 9-qubit chip QPU that features tunable couplers for fast two-qubit operations and a 5-qubit chip for testing single-qubit operations; Novera QPU that is based in fourth generation Ankaa-class architecture; 36-qubit Cepheus-1-36Q system, a multi-chip quantum computer; and 84-qubit Ankaa-3 quantum computer. The company also sells access to its quantum computers through QCaaS. In addition, the company offers Rigetti quantum cloud services, a platform that provides support for various range of programming capabilities, public or private clouds integration, and connectivity, as well as quantum operating system software that supports public and private cloud architectures. Further, it offers QCS Outpost, a distributed software environment for operating, administering, and monitoring the overall system; Rigetti Foundry Services that delivers superconducting quantum chips to advance and accelerate quantum information science and technology research and development; and professional services, such as algorithm development, benchmarking, quantum application...",
+  "industry": "Computer Hardware",
+  "sector": "Technology",
+  "country": "United States",
+  "website": "https://www.rigetti.com",
+  "employees": 162,
+  "city": "Berkeley",
+  "state": "CA",
+  "metrics": {
+    "forwardPE": -51.369865,
+    "priceToBook": 7.11575,
+    "enterpriseToEbitda": -35.443,
+    "dividendYield": 0.0,
+    "profitMargins": 0.0,
+    "operatingMargins": -8.56644,
+    "returnOnAssets": -0.10943,
+    "returnOnEquity": -0.08939,
+    "beta": 2.229,
+    "trailingEps": -0.29
+  },
+  "analyst": {
+    "targetMeanPrice": 18.99077
+  },
+  "calendar": {
+    "earningsDate": "2027-03-04",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": 7088000.0,
+      "latestAnnualDate": "2025-12-31",
+      "yoyPct": -34.30954587581094,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": -11.944130925507901,
+      "fiveYearHigh": -5.938041305796136,
+      "fiveYearLow": -11.944130925507901,
+      "trend": "compressing"
+    },
+    "freeCashFlow": {
+      "latestAnnual": -77219000.0,
+      "fiveYearAvg": -71002000.0,
+      "trend": "compressing"
+    },
+    "balanceSheet": {
+      "totalDebt": 7167000.0,
+      "totalCash": 44851000.0,
+      "netCash": 37684000.0,
+      "currentRatio": 37.42264647794602
+    }
+  }
+}

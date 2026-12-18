@@ -1,0 +1,59 @@
+{
+  "symbol": "SBNOR.OL",
+  "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+  "description": "Sparebanken Norge, a financial services company, provides banking and financing services. The company is involved in investment banking; trading in securities for professional investors; leasing and selling mortgage loans; and real estate agency business. It serves retail and commercial markets, as well as the public sector in Southern, Western, and Eastern Norway. Sparebanken Norge was founded in 1823 and is headquartered in Bergen, Norway.",
+  "industry": "Banks - Regional",
+  "sector": "Financial Services",
+  "country": "Norway",
+  "website": "https://www.sbnorge.no",
+  "employees": 1648,
+  "city": "Bergen",
+  "metrics": {
+    "trailingPE": 9.564394,
+    "forwardPE": 11.793554,
+    "priceToBook": 0.7108771,
+    "dividendYield": 6.06,
+    "payoutRatio": 0.7581,
+    "profitMargins": 0.54097,
+    "operatingMargins": 0.67137,
+    "returnOnAssets": 0.01228,
+    "returnOnEquity": 0.13393,
+    "beta": 0.397,
+    "trailingEps": 21.12,
+    "exDividendDate": "2026-03-27"
+  },
+  "analyst": {
+    "recommendationMean": 2.5,
+    "targetMeanPrice": 223.0
+  },
+  "calendar": {
+    "earningsDate": "2027-02-05",
+    "lastFiscalYearEnd": "2025-12-31"
+  },
+  "news": [],
+  "financials": {
+    "revenue": {
+      "latestAnnual": null,
+      "latestAnnualDate": null,
+      "yoyPct": null,
+      "cagr5y": null
+    },
+    "operatingMargin": {
+      "latest": null,
+      "fiveYearHigh": null,
+      "fiveYearLow": null,
+      "trend": null
+    },
+    "freeCashFlow": {
+      "latestAnnual": 6860000000.0,
+      "fiveYearAvg": 4288750000.0,
+      "trend": "expanding"
+    },
+    "balanceSheet": {
+      "totalDebt": 198065000000.0,
+      "totalCash": 86000000.0,
+      "netCash": -197979000000.0,
+      "currentRatio": null
+    }
+  }
+}
