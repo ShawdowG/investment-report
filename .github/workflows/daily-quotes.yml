@@ -33,11 +33,17 @@ jobs:
       - name: Fetch daily quotes
         run: python scripts/fetch-quotes.py
 
+      - name: Normalize public events and check privacy
+        run: |
+          python -m unittest discover -s scripts -p 'test_*public*.py'
+          python scripts/normalize-public-events.py
+          python scripts/check-public-artifacts.py data/quotes data/company data/events
+
       - name: Commit refreshed quotes
         run: |
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name  "github-actions[bot]"
-          git add data/quotes/ data/company/
+          git add data/quotes/ data/company/ data/events/
           git diff --cached --quiet \
             && echo "No quote or company changes to commit." \
             || git commit -m "auto: daily quotes + company $(date -u +%Y-%m-%d)"
@@ -57,6 +63,9 @@ jobs:
       - name: Quality gate and static export
         run: npm run check
         working-directory: web-app
+
+      - name: Check static deployment artifacts
+        run: python scripts/check-public-artifacts.py data/quotes data/company data/events web-app/out
 
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy out --project-name investment-report-app --commit-dirty=true

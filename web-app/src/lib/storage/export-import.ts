@@ -1,13 +1,17 @@
 import type { ResearchFileMeta } from "@/lib/domain/research-file";
+import { legacyPositionsToTransactions } from "@/lib/domain/portfolio";
 import {
   listAllFilesForBackup,
   replaceAllFilesFromBackup,
   type ResearchFileBackupEntry,
 } from "./research-files-store";
 import { readJsonResult, removeKey, writeJson } from "./local-storage";
+import { parseBriefHistory } from "./brief-history-store";
+import { parseBriefConfigs, parseBriefSnapshot } from "./brief-generation-store";
 import { DATASET_IDS, DATASET_REGISTRY, type DatasetId } from "./registry";
 
-export const EXPORT_SCHEMA = "investment-report-v2" as const;
+export const EXPORT_SCHEMA = "investment-report-v3" as const;
+export const PREVIOUS_EXPORT_SCHEMA = "investment-report-v2" as const;
 export const LEGACY_EXPORT_SCHEMA = "investment-report-v1" as const;
 
 type ExportData = Record<DatasetId, unknown>;
@@ -25,9 +29,10 @@ export interface ExportPayload {
 }
 
 export interface LegacyExportPayload {
-  schema: typeof LEGACY_EXPORT_SCHEMA;
+  schema: typeof LEGACY_EXPORT_SCHEMA | typeof PREVIOUS_EXPORT_SCHEMA;
   exportedAt?: string;
   data: Partial<ExportData>;
+  files?: EncodedResearchFile[];
 }
 
 export type ImportPayload = ExportPayload | LegacyExportPayload;
@@ -36,7 +41,11 @@ function readDataset(id: DatasetId): unknown {
   const entry = DATASET_REGISTRY[id];
   const result = readJsonResult<unknown>(entry.key);
   if (!result.ok) throw new Error(result.message);
-  return result.status === "missing" ? entry.defaultValue : result.value;
+  const value = result.status === "missing" ? entry.defaultValue : result.value;
+  if (id === "briefHistory") return parseBriefHistory(value);
+  if (id === "briefConfigs") return parseBriefConfigs(value);
+  if (id === "briefSnapshot") return parseBriefSnapshot(value);
+  return value;
 }
 
 function bytesToBase64(bytes: Uint8Array): string {
@@ -128,14 +137,25 @@ export function parseImportText(raw: string): ImportValidationResult {
     return { ok: false, reason: "Top-level value must be an object." };
   }
   const object = candidate as Record<string, unknown>;
-  if (object.schema !== EXPORT_SCHEMA && object.schema !== LEGACY_EXPORT_SCHEMA) {
+  if (object.schema !== EXPORT_SCHEMA && object.schema !== PREVIOUS_EXPORT_SCHEMA && object.schema !== LEGACY_EXPORT_SCHEMA) {
     return { ok: false, reason: "Unrecognized backup schema marker." };
   }
   if (typeof object.data !== "object" || object.data === null || Array.isArray(object.data)) {
     return { ok: false, reason: "Missing 'data' object." };
   }
-  if (object.schema === EXPORT_SCHEMA && !Array.isArray(object.files)) {
-    return { ok: false, reason: "Version 2 backup is missing its files array." };
+  if (object.schema !== LEGACY_EXPORT_SCHEMA && !Array.isArray(object.files)) {
+    return { ok: false, reason: "Backup is missing its files array." };
+  }
+  if (object.schema === EXPORT_SCHEMA) {
+    const data = object.data as Record<string, unknown>;
+    if (!Object.hasOwn(data, "briefHistory")) return { ok: false, reason: "Version 3 backup is missing brief history." };
+    try {
+      parseBriefHistory(data.briefHistory);
+      if (Object.hasOwn(data, "briefConfigs")) parseBriefConfigs(data.briefConfigs);
+      if (Object.hasOwn(data, "briefSnapshot")) parseBriefSnapshot(data.briefSnapshot);
+    } catch (error) {
+      return { ok: false, reason: `Invalid brief history: ${error instanceof Error ? error.message : "unknown error"}` };
+    }
   }
   return { ok: true, payload: candidate as ImportPayload };
 }
@@ -156,17 +176,36 @@ function restoreLocalValues(backup: Map<string, string | null>): void {
 /** Legacy backups update only fields they contain; omitted personal data is retained. */
 export async function applyImport(payload: ImportPayload): Promise<void> {
   if (typeof window === "undefined") throw new Error("Import is only available in the browser.");
-  const ids = DATASET_IDS.filter((id) => Object.hasOwn(payload.data, id));
+  const importedData: Partial<ExportData> = { ...payload.data };
+  if (payload.schema === EXPORT_SCHEMA) {
+    if (!Object.hasOwn(importedData, "briefHistory")) throw new Error("Version 3 backup is missing brief history.");
+    importedData.briefHistory = parseBriefHistory(importedData.briefHistory);
+    importedData.briefConfigs = parseBriefConfigs(importedData.briefConfigs ?? {});
+    importedData.briefSnapshot = parseBriefSnapshot(importedData.briefSnapshot ?? null);
+  } else {
+    // Older backups never owned this dataset, even if an unexpected field is present.
+    delete importedData.briefHistory;
+  }
+  // Early v2 backups predate the ledger. Convert their preserved position rows
+  // during restore so an existing device ledger cannot leak into the restored state.
+  if (
+    payload.schema !== LEGACY_EXPORT_SCHEMA
+    && !Object.hasOwn(importedData, "portfolioTransactions")
+    && Object.hasOwn(importedData, "portfolio")
+  ) {
+    importedData.portfolioTransactions = legacyPositionsToTransactions(importedData.portfolio);
+  }
+  const ids = DATASET_IDS.filter((id) => Object.hasOwn(importedData, id));
   const localBackup = backupLocalValues(ids);
-  const fileBackup = payload.schema === EXPORT_SCHEMA ? await listAllFilesForBackup() : null;
+  const fileBackup = payload.schema !== LEGACY_EXPORT_SCHEMA ? await listAllFilesForBackup() : null;
   try {
     for (const id of ids) {
-      const value = payload.data[id];
+      const value = importedData[id];
       if (value === undefined || value === null) removeKey(DATASET_REGISTRY[id].key);
       else writeJson(DATASET_REGISTRY[id].key, value);
     }
-    if (payload.schema === EXPORT_SCHEMA) {
-      await replaceAllFilesFromBackup(decodeFiles(payload.files));
+    if (payload.schema !== LEGACY_EXPORT_SCHEMA) {
+      await replaceAllFilesFromBackup(decodeFiles(payload.files ?? []));
     }
   } catch (error) {
     restoreLocalValues(localBackup);

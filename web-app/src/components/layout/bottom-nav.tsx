@@ -16,7 +16,8 @@ import {
 export function BottomNav() {
   const pathname = usePathname() ?? "/";
   const [moreOpen, setMoreOpen] = useState(false);
-  const moreItems = [...EXPLORE_NAVIGATION, SETTINGS_NAVIGATION];
+  const mobilePrimary = PRIMARY_NAVIGATION.slice(0, 4);
+  const moreItems = [...PRIMARY_NAVIGATION.slice(4), ...EXPLORE_NAVIGATION, SETTINGS_NAVIGATION];
   const moreActive = moreItems.some((item) =>
     isActiveNavigation(pathname, item.href),
   );
@@ -27,7 +28,7 @@ export function BottomNav() {
         className="fixed bottom-0 left-0 right-0 z-40 border-t border-border-subtle bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden"
       >
       <ul className="grid h-16 grid-cols-5">
-        {PRIMARY_NAVIGATION.map((item) => {
+        {mobilePrimary.map((item) => {
           const active = isActiveNavigation(pathname, item.href);
           const { Icon, label } = item;
           return (

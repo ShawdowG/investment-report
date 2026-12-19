@@ -1,0 +1,30 @@
+[
+  {
+    "id": "evt_2ac39500ca1aa205",
+    "symbol": "DUOL",
+    "type": "price-move",
+    "date": "2026-12-11",
+    "observedAt": "2026-12-12T11:56:40.172236Z",
+    "title": "DUOL rose 5.6% on 2026-12-11",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/DUOL.json"
+    ],
+    "summary": "Daily close moved from 157.59 to 166.38 (+5.6%)."
+  },
+  {
+    "id": "evt_70af3245b37605f6",
+    "symbol": "META",
+    "type": "price-move",
+    "date": "2026-12-11",
+    "observedAt": "2026-12-12T11:56:40.172236Z",
+    "title": "META rose 5.9% on 2026-12-11",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/META.json"
+    ],
+    "summary": "Daily close moved from 649.34 to 687.34 (+5.9%)."
+  }
+]

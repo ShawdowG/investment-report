@@ -137,13 +137,11 @@ export function LightTrajectory({ symbol }: LightTrajectoryProps) {
       <SectionHeader
         title="Light trajectory"
         caption="Each dot is a thesis save or quarterly review."
-        action={
-          <RangePills
-            ranges={RANGE_OPTIONS}
-            selectedIdx={rangeIdx}
-            onSelect={setRangeIdx}
-          />
-        }
+      />
+      <RangePills
+        ranges={RANGE_OPTIONS}
+        selectedIdx={rangeIdx}
+        onSelect={setRangeIdx}
       />
       {sliced.length === 0 ? (
         <p className="font-body-compact text-body-compact text-text-secondary">

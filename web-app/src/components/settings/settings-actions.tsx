@@ -39,7 +39,7 @@ export function SettingsActions() {
     setPendingDemo(false);
     setBanner(
       "info",
-      "Demo watchlist, portfolio, ticker notes, and research dispatches loaded. Theses, reviews, strategies, preferences, and research files were not changed.",
+      "Demo watchlist, portfolio, ticker notes, and research dispatches loaded. Theses, reviews, strategies, preferences, brief history, and research files were not changed.",
     );
   }
 
@@ -52,7 +52,7 @@ export function SettingsActions() {
     setPendingClear(false);
     setBanner(
       "warn",
-      "Watchlist, portfolio, ticker notes, and research dispatches cleared. Theses, reviews, strategies, preferences, and research files were retained.",
+      "Watchlist, portfolio, ticker notes, and research dispatches cleared. Theses, reviews, strategies, preferences, brief history, and research files were retained.",
     );
   }
 
@@ -100,7 +100,7 @@ export function SettingsActions() {
       setPendingImport(null);
       setBanner(
         "info",
-        "Import applied. Refresh /watchlist, /portfolio, /research, /strategies to see the restored state.",
+        "Import applied. Refresh Watchlist, Portfolio, Briefs, Research, or Strategies to see restored data.",
       );
     } catch (err) {
       setBanner(
@@ -147,10 +147,11 @@ export function SettingsActions() {
           </p>
         ) : null}
         <p className="font-body-compact text-body-compact text-text-secondary">
-          Export covers watchlist, portfolio, ticker notes, research dispatches,
+          Version 3 export includes your personal brief history, watchlist,
+          portfolio positions and transactions, ticker notes, research dispatches,
           strategies, dashboard preferences, theses, quarterly reviews, and
-          attachment bytes. Version 1 backups remain importable and do not clear
-          newer datasets they do not contain.
+          research attachment bytes. Keep the downloaded file private. Version 1
+          and 2 backups remain importable; they retain brief history on this device.
         </p>
       </Card>
 
@@ -165,7 +166,7 @@ export function SettingsActions() {
         </Button>
         <ul className="list-disc space-y-1 pl-5 font-body-compact text-body-compact text-text-secondary marker:text-text-secondary/60">
           <li>Replaces watchlist, portfolio, ticker notes, and research dispatches.</li>
-          <li>Retains theses, quarterly reviews, strategies, preferences, and research files.</li>
+          <li>Retains theses, quarterly reviews, strategies, preferences, brief history, and research files.</li>
         </ul>
       </Card>
 
@@ -179,14 +180,14 @@ export function SettingsActions() {
           Clear watchlist, portfolio, notes & dispatches
         </Button>
         <p className="font-body-compact text-body-compact text-text-secondary">
-          Theses, quarterly reviews, strategies, dashboard preferences, and research files are retained.
+          Theses, quarterly reviews, strategies, dashboard preferences, brief history, and research files are retained.
         </p>
       </Card>
 
       <ConfirmDialog
         open={pendingImport !== null}
         title="Overwrite local data?"
-        description="This restores every dataset present in the backup. Version 2 backups also replace research attachments. Continue?"
+        description={pendingImport?.schema === "investment-report-v3" ? "This restores local datasets, research attachments, and personal brief history from the version 3 backup. Continue?" : pendingImport?.schema === "investment-report-v2" ? "This restores datasets in the version 2 backup and replaces research attachments. Brief history on this device stays unchanged. Continue?" : "This restores datasets in the version 1 backup. Brief history and newer datasets on this device stay unchanged. Continue?"}
         confirmLabel="Overwrite"
         destructive
         onConfirm={confirmImport}
@@ -196,7 +197,7 @@ export function SettingsActions() {
       <ConfirmDialog
         open={pendingDemo}
         title="Replace four datasets with demo data?"
-        description="This replaces your watchlist, portfolio, ticker notes, and research dispatches. It retains theses, quarterly reviews, strategies, preferences, and research files."
+        description="This replaces your watchlist, portfolio, ticker notes, and research dispatches. It retains theses, quarterly reviews, strategies, preferences, brief history, and research files."
         confirmLabel="Load demo data"
         destructive
         onConfirm={confirmLoadDemo}
@@ -206,7 +207,7 @@ export function SettingsActions() {
       <ConfirmDialog
         open={pendingClear}
         title="Clear four local datasets?"
-        description="This removes watchlist, portfolio, ticker notes, and research dispatches. It retains theses, quarterly reviews, strategies, preferences, and research files. It cannot be undone."
+        description="This removes watchlist, portfolio, ticker notes, and research dispatches. It retains theses, quarterly reviews, strategies, preferences, brief history, and research files. It cannot be undone."
         confirmLabel="Clear four datasets"
         destructive
         onConfirm={confirmClear}

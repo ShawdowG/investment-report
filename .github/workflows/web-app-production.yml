@@ -7,6 +7,7 @@ on:
       - "web-app/**"
       - "data/quotes/**"
       - "data/company/**"
+      - "data/events/**"
       - ".github/workflows/web-app-production.yml"
   workflow_dispatch:
 
@@ -32,6 +33,9 @@ jobs:
 
       - name: Quality gate and static export
         run: npm run check
+
+      - name: Check public and static deployment artifacts
+        run: python ../scripts/check-public-artifacts.py ../data/quotes ../data/company ../data/events out
 
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy out --project-name investment-report-app --commit-dirty=true

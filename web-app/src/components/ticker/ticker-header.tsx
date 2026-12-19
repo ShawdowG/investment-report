@@ -352,10 +352,10 @@ function PortfolioQuickAction({ symbol, position, onSaved }: PortfolioQuickActio
 
   useEffect(() => {
     if (!open) return;
-    setQty(position ? String(position.quantity) : "");
-    setAvg(position ? String(position.avgPrice) : "");
+    setQty("");
+    setAvg("");
     setError(null);
-  }, [open, position]);
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
@@ -401,8 +401,8 @@ function PortfolioQuickAction({ symbol, position, onSaved }: PortfolioQuickActio
 
   const inPortfolio = position !== null;
   const triggerLabel = inPortfolio
-    ? `Edit ${symbol} position (${fmtQtyChip(position.quantity)} @ ${position.avgPrice})`
-    : `Add ${symbol} to portfolio`;
+    ? `Record another ${symbol} buy; current position is ${fmtQtyChip(position.quantity)} shares`
+    : `Record a ${symbol} buy`;
 
   return (
     <>
@@ -416,20 +416,14 @@ function PortfolioQuickAction({ symbol, position, onSaved }: PortfolioQuickActio
         className="inline-flex min-h-11 items-center gap-1 px-3 py-2 rounded-md font-body-compact text-body-compact border border-border-subtle bg-surface-variant text-text-secondary hover:bg-surface-elevated hover:text-text-primary transition-colors"
       >
         <Briefcase aria-hidden="true" className="size-3.5" />
-        {inPortfolio ? (
-          <span className="font-data-mono">
-            {fmtQtyChip(position.quantity)} sh
-          </span>
-        ) : (
-          <span>Add to portfolio</span>
-        )}
+        <span>{inPortfolio ? "Record buy" : "Add to portfolio"}</span>
       </button>
       {open && pos && typeof document !== "undefined"
         ? createPortal(
             <div
               ref={popoverRef}
               role="dialog"
-              aria-label={`${inPortfolio ? "Edit" : "Add"} portfolio position for ${symbol}`}
+              aria-label={`Record a USD buy for ${symbol}`}
               style={{ position: "fixed", top: pos.top, left: pos.left, zIndex: 100, minWidth: 240 }}
               className="rounded-md border border-border-subtle bg-surface p-3 shadow-lg"
             >
@@ -462,7 +456,7 @@ function PortfolioQuickAction({ symbol, position, onSaved }: PortfolioQuickActio
                     htmlFor={`portfolio-avg-${symbol}`}
                     className="block font-label-caps text-label-caps text-text-secondary uppercase"
                   >
-                    Avg price
+                    Buy price (USD)
                   </label>
                   <input
                     id={`portfolio-avg-${symbol}`}
@@ -494,7 +488,7 @@ function PortfolioQuickAction({ symbol, position, onSaved }: PortfolioQuickActio
                     type="submit"
                     className="px-2 py-1 rounded font-body-compact text-body-compact bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
                   >
-                    {inPortfolio ? "Save" : "Add"}
+                    Record buy
                   </button>
                 </div>
               </form>

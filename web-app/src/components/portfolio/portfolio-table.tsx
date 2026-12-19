@@ -30,7 +30,7 @@ export type PortfolioUpdatePatch = Partial<
 
 interface PortfolioTableProps {
   positions: PortfolioPosition[];
-  onRemove: (symbol: string) => void;
+  onRemove?: (symbol: string) => void;
   onUpdate?: (symbol: string, patch: PortfolioUpdatePatch) => void;
   /** When provided, renders the full P&L columns. Rows without a matching
    *  snapshot still render cost-basis but show "—" for live values. */
@@ -144,7 +144,7 @@ export function PortfolioTable({
       <div className="rounded-lg border border-dashed border-border-subtle bg-surface p-card-padding">
         <h2 className="font-h2 text-h2 text-text-primary">Add your first position</h2>
         <p className="mt-1 font-body-compact text-body-compact text-text-secondary">
-          Positions are manual and stay in this browser. Add quantity and average price above to calculate performance.
+          Add a buy transaction above. Positions and average cost are calculated from the ledger.
         </p>
       </div>
     );
@@ -187,14 +187,16 @@ export function PortfolioTable({
                   </Link>
                 ) : null}
               </div>
-              <Button
-                variant="ghost"
-                size="icon"
-                aria-label={`Remove ${position.symbol}`}
-                onClick={() => setPendingRemove(position.symbol)}
-              >
-                <X />
-              </Button>
+              {onRemove ? (
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  aria-label={`Remove ${position.symbol}`}
+                  onClick={() => setPendingRemove(position.symbol)}
+                >
+                  <X />
+                </Button>
+              ) : null}
             </div>
             <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-3">
               <div>
@@ -279,9 +281,11 @@ export function PortfolioTable({
                 </TableHead>
               </>
             ) : null}
-            <TableHead className="w-12 text-right">
-              <span className="sr-only">Actions</span>
-            </TableHead>
+            {onRemove ? (
+              <TableHead className="w-12 text-right">
+                <span className="sr-only">Actions</span>
+              </TableHead>
+            ) : null}
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -382,16 +386,18 @@ export function PortfolioTable({
                     </TableCell>
                   </>
                 ) : null}
-                <TableCell className="text-right">
-                  <Button
-                    variant="ghost"
-                    size="icon-sm"
-                    aria-label={`Remove ${p.symbol}`}
-                    onClick={() => setPendingRemove(p.symbol)}
-                  >
-                    <X />
-                  </Button>
-                </TableCell>
+                {onRemove ? (
+                  <TableCell className="text-right">
+                    <Button
+                      variant="ghost"
+                      size="icon-sm"
+                      aria-label={`Remove ${p.symbol}`}
+                      onClick={() => setPendingRemove(p.symbol)}
+                    >
+                      <X />
+                    </Button>
+                  </TableCell>
+                ) : null}
               </TableRow>
             );
           })}
@@ -404,18 +410,20 @@ export function PortfolioTable({
         <span className="text-text-primary font-data-mono">Total cost {fmtMoney(totalCost)}</span>
       </div>
     </div>
-    <ConfirmDialog
-      open={pendingRemove !== null}
-      title={`Remove ${pendingRemove ?? "position"} from the portfolio?`}
-      description="This removes the manual holding and its performance calculations. Watchlist, thesis, notes, and research files stay unchanged."
-      confirmLabel="Remove position"
-      destructive
-      onConfirm={() => {
-        if (pendingRemove) onRemove(pendingRemove);
-        setPendingRemove(null);
-      }}
-      onCancel={() => setPendingRemove(null)}
-    />
+    {onRemove ? (
+      <ConfirmDialog
+        open={pendingRemove !== null}
+        title={`Remove ${pendingRemove ?? "position"} from the portfolio?`}
+        description="This removes the manual holding and its performance calculations. Watchlist, thesis, notes, and research files stay unchanged."
+        confirmLabel="Remove position"
+        destructive
+        onConfirm={() => {
+          if (pendingRemove) onRemove(pendingRemove);
+          setPendingRemove(null);
+        }}
+        onCancel={() => setPendingRemove(null)}
+      />
+    ) : null}
     </>
   );
 }

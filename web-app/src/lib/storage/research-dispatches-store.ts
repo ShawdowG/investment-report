@@ -18,13 +18,17 @@ function readItems(): ResearchDispatch[] {
     ) {
       continue;
     }
+    const metrics = sanitizeMetrics(candidate.metrics);
     items.push({
       id: candidate.id,
       title: candidate.title,
       body: candidate.body,
       createdAt: candidate.createdAt,
-      ...(candidate.ticker ? { ticker: candidate.ticker } : {}),
-      ...(candidate.updatedAt ? { updatedAt: candidate.updatedAt } : {}),
+      ...(typeof candidate.ticker === "string" && candidate.ticker.trim() ? { ticker: candidate.ticker.trim().toUpperCase() } : {}),
+      ...(typeof candidate.updatedAt === "string" ? { updatedAt: candidate.updatedAt } : {}),
+      ...(isType(candidate.type) ? { type: candidate.type } : {}),
+      ...(isPhase(candidate.phase) ? { phase: candidate.phase } : {}),
+      ...(metrics.length ? { metrics } : {}),
     });
   }
   return items;
@@ -55,6 +59,29 @@ export interface DispatchInput {
   title: string;
   body: string;
   ticker?: string;
+  type?: ResearchDispatch["type"] | "";
+  phase?: ResearchDispatch["phase"] | "";
+  metrics?: ResearchDispatch["metrics"];
+}
+
+function isType(value: unknown): value is ResearchDispatch["type"] {
+  return value === "research" || value === "theory" || value === "thought";
+}
+
+function isPhase(value: unknown): value is ResearchDispatch["phase"] {
+  return value === "before_buy" || value === "at_buy" || value === "follow_up";
+}
+
+function sanitizeMetrics(value: unknown): NonNullable<ResearchDispatch["metrics"]> {
+  if (!Array.isArray(value)) return [];
+  return value.slice(0, 3).flatMap((item) => {
+    if (typeof item !== "object" || item === null) return [];
+    const candidate = item as { label?: unknown; value?: unknown };
+    if (typeof candidate.label !== "string" || typeof candidate.value !== "string") return [];
+    const label = candidate.label.trim().slice(0, 60);
+    const metric = candidate.value.trim().slice(0, 100);
+    return label && metric ? [{ label, value: metric }] : [];
+  });
 }
 
 export function getDispatches(): ResearchDispatch[] {
@@ -68,12 +95,17 @@ export function getDispatch(id: string): ResearchDispatch | null {
 export function createDispatch(input: DispatchInput): ResearchDispatch {
   const items = readItems();
   const now = new Date().toISOString();
+  const metrics = sanitizeMetrics(input.metrics);
+  const ticker = normalizeTicker(input.ticker);
   const next: ResearchDispatch = {
     id: genId(),
     title: input.title.trim(),
     body: input.body,
     createdAt: now,
-    ...(normalizeTicker(input.ticker) ? { ticker: normalizeTicker(input.ticker)! } : {}),
+    ...(ticker ? { ticker } : {}),
+    ...(isType(input.type) ? { type: input.type } : {}),
+    ...(isPhase(input.phase) ? { phase: input.phase } : {}),
+    ...(metrics.length ? { metrics } : {}),
   };
   try {
     const ok = writeJson(STORAGE_KEY, [next, ...items]);
@@ -102,6 +134,19 @@ export function updateDispatch(
     const t = normalizeTicker(patch.ticker);
     if (t) next.ticker = t;
     else delete next.ticker;
+  }
+  if (patch.type !== undefined) {
+    if (isType(patch.type)) next.type = patch.type;
+    else delete next.type;
+  }
+  if (patch.phase !== undefined) {
+    if (isPhase(patch.phase)) next.phase = patch.phase;
+    else delete next.phase;
+  }
+  if (patch.metrics !== undefined) {
+    const metrics = sanitizeMetrics(patch.metrics);
+    if (metrics.length) next.metrics = metrics;
+    else delete next.metrics;
   }
   next.updatedAt = new Date().toISOString();
   items[idx] = next;

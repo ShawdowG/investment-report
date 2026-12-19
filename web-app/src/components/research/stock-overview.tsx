@@ -113,10 +113,13 @@ export function StockOverview({
   });
   const hasNews = safeNews.length > 0;
   const hasOverview = !!company?.description;
+  const hasMarketData = daily.length > 0;
+  const visibleStats = hasMarketData ? stats : stats.filter((row) => row.value !== MISSING);
 
   return (
     <Card className="p-card-padding gap-4">
       {/* Chart row */}
+      {hasMarketData ? (
       <div className="space-y-3">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <div className="flex items-baseline gap-2">
@@ -166,11 +169,20 @@ export function StockOverview({
           </div>
         )}
       </div>
+      ) : (
+        <div className="space-y-1">
+          <h2 className="font-h2 text-h2 font-data-mono text-text-primary">{upper} market data</h2>
+          <p className="font-body-compact text-body-compact text-text-secondary">
+            Quote history is unavailable for this stock.
+          </p>
+        </div>
+      )}
 
       {/* Stats grid */}
+      {visibleStats.length ? (
       <div className="border-t border-border-subtle pt-4">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-4">
-          {stats.map((row) => (
+        <div className="grid grid-cols-1 gap-x-6 gap-y-2 min-[370px]:grid-cols-2 sm:grid-cols-4">
+          {visibleStats.map((row) => (
             <div
               key={row.label}
               className="flex items-baseline justify-between gap-2 border-b border-border-subtle/60 py-1"
@@ -185,6 +197,7 @@ export function StockOverview({
           ))}
         </div>
       </div>
+      ) : null}
 
       {/* News headlines */}
       {hasNews ? (

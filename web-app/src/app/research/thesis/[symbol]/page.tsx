@@ -55,9 +55,7 @@ export default async function ThesisPage({ params }: PageProps) {
             {symbol} thesis
           </h1>
           <p className="font-body-compact text-body-compact text-text-secondary">
-            Capture the §1 input snapshot, your thesis bullets, and the trade
-            plan. Deep-dive sections (fundamentals, scenarios, light) ship in
-            W8.B-L.
+            Your current assessment, position, and notes for this investment case.
           </p>
         </header>
         <ThesisForm

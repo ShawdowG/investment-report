@@ -6,6 +6,7 @@ import {
   type DatasetId,
   type DatasetVersions,
 } from "./registry";
+import { legacyPositionsToTransactions } from "@/lib/domain/portfolio";
 
 export interface KeyValueStorage {
   getItem(key: string): string | null;
@@ -66,12 +67,19 @@ export function runLocalDataMigrations(storage: KeyValueStorage): MigrationResul
       const raw = storage.getItem(entry.key);
       before.set(entry.key, raw);
       let value: unknown = raw === null ? entry.defaultValue : JSON.parse(raw);
+      if (id === "portfolioTransactions" && raw === null && fromVersion === 0) {
+        const legacyRaw = storage.getItem(DATASET_REGISTRY.portfolio.key);
+        const legacyPositions = legacyRaw === null ? [] : JSON.parse(legacyRaw);
+        value = legacyPositionsToTransactions(legacyPositions);
+      }
       for (let version = fromVersion; version < entry.version; version += 1) {
         const migrate = MIGRATIONS[id][version];
         if (!migrate) throw new Error(`Missing ${id} migration to version ${version + 1}.`);
         value = migrate(value);
       }
-      if (raw !== null) storage.setItem(entry.key, JSON.stringify(value));
+      if (raw !== null || id === "portfolioTransactions") {
+        storage.setItem(entry.key, JSON.stringify(value));
+      }
       versions[id] = entry.version;
       migrated.push(id);
     }

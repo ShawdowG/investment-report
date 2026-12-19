@@ -1,0 +1,11 @@
+# Browser-local brief assembler inputs
+
+`assemblePortfolioBrief` is a pure domain function. The follow-up browser integration must supply positions from the local ledger, canonical `Thesis` records, public quote snapshots and events, a fixed public symbol universe, and the previous locally stored brief. It must call this function in the browser only and persist the returned value locally only.
+
+Each held symbol needs an explicit `HoldingBriefConfig.policy`. There is no default policy. The UI must collect a per-holding `riskProfile` or, for `employee-stock`, a separate `employeeStockRiskProfile`. It must also collect or derive *reviewed* thesis, valuation, and opportunity states; the assembler does not infer those states from headlines or free-form thesis text. Optional profit and price-move review thresholds are explicit per holding. A missing policy is an input error; missing risk or evidence produces an uncertainty review.
+
+The integration must provide `previousPrices` from a local previous public quote snapshot. Missing previous prices produce uncertainty reviews and cannot create a level crossing. The assembler calculates weights only when every position has a valid quote in the same currency. Mixed currencies, incomplete coverage, and currency mismatches make all weights uncertain. FX conversion, if needed, requires a separate explicit rate source and policy.
+
+For incremental assembly, the caller may pass `locallyUnchangedSymbols` only after comparing its previous and current position, config, thesis, and quote snapshots **locally**, including same-day quote revisions. Without that hint every holding is reassessed. New or revised public events, newer thesis timestamps, or a newer quote date force reassessment even with the hint. The prior brief stores neither position nor quote snapshots, so the integration must keep the comparison snapshot locally. Prior briefs and public events are parsed before assembly; a failure throws without mutating history.
+
+The output contains symbols, decision states, short rule explanations, and public events. It contains no quantities, weights, risk limits, portfolio values, or thesis text. It is still personalized and must never be sent to CI, public JSON, or an AI provider.

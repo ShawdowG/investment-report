@@ -1,5 +1,6 @@
 import {
   ChartCandlestick,
+  FileClock,
   Eye,
   LayoutDashboard,
   LineChart,
@@ -40,6 +41,12 @@ export const PRIMARY_NAVIGATION: NavigationItem[] = [
     label: "Research",
     description: "Manage theses and research dispatches",
     Icon: NotebookPen,
+  },
+  {
+    href: "/briefs",
+    label: "Briefs",
+    description: "Local portfolio brief history",
+    Icon: FileClock,
   },
 ];
 

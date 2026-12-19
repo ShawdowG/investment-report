@@ -1,0 +1,39 @@
+name: Public market events — privacy and contract
+
+on:
+  pull_request:
+    paths:
+      - "scripts/normalize-public-events.py"
+      - "scripts/check-public-artifacts.py"
+      - "scripts/test_*public*.py"
+      - "data/events/**"
+      - "data/quotes/**"
+      - "data/company/**"
+      - "web-app/**"
+      - ".github/workflows/public-events-ci.yml"
+
+jobs:
+  verify-public-artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test public event normalization and privacy rules
+        run: python -m unittest discover -s scripts -p 'test_*public*.py'
+      - name: Scan generated public JSON
+        run: python scripts/check-public-artifacts.py data/quotes data/company data/events
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: npm
+          cache-dependency-path: web-app/package-lock.json
+      - name: Install web-app dependencies
+        run: npm ci
+        working-directory: web-app
+      - name: Quality gate and static export
+        run: npm run check
+        working-directory: web-app
+      - name: Scan static deployment artifacts
+        run: python scripts/check-public-artifacts.py data/quotes data/company data/events web-app/out

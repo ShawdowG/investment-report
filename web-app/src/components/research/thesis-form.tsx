@@ -56,6 +56,7 @@ import { QuarterlyReviewTimeline } from "./quarterly-review-timeline";
 import { FilesSection } from "./files-section";
 import { ResearchHelpers } from "./research-helpers";
 import { StockOverview } from "./stock-overview";
+import { ResearchCaseContext } from "./research-case-context";
 import { buildChatGPTPrompt } from "@/lib/research/thesis-markdown";
 import type { CompanyInfo } from "@/lib/domain/company";
 import type { QuoteSeries } from "@/lib/quotes/types";
@@ -858,6 +859,7 @@ export function ThesisForm({
   if (viewMode === "view" && existing) {
     return (
       <div className="space-y-4">
+        <ResearchCaseContext symbol={upper} quote={snapshots[upper]} thesis={existing} />
         <StockOverview
           symbol={upper}
           daily={series?.daily ?? []}
