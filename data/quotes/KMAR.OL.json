@@ -1,13 +1,13 @@
 {
   "symbol": "KMAR.OL",
   "meta": {
-    "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+    "generatedAt": "2026-12-19T01:33:57.150702+00:00",
     "name": "Kongsberg Maritime ASA",
     "currency": "NOK",
     "exchange": "OSL",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "peRatio": 21.239437,
+    "peRatio": 21.96479,
     "dividendYield": 0.0
   },
   "daily": [
@@ -1346,6 +1346,14 @@
       "low": 60.46,
       "close": 60.54,
       "volume": 638425
+    },
+    {
+      "date": "2026-12-17",
+      "open": 61.02,
+      "high": 61.38,
+      "low": 59.96,
+      "close": 60.32,
+      "volume": 735029
     }
   ]
 }

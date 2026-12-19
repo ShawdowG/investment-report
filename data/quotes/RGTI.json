@@ -1,13 +1,13 @@
 {
   "symbol": "RGTI",
   "meta": {
-    "generatedAt": "2026-12-18T01:40:06.802814+00:00",
+    "generatedAt": "2026-12-19T01:33:57.150702+00:00",
     "name": "Rigetti Computing, Inc.",
     "currency": "USD",
     "exchange": "NCM",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "marketCap": 3856308736.0,
+    "marketCap": 4528163328.0,
     "dividendYield": 0.0
   },
   "daily": [
@@ -11378,6 +11378,14 @@
       "low": 10.09,
       "close": 10.42,
       "volume": 15393700
+    },
+    {
+      "date": "2026-12-17",
+      "open": 10.82,
+      "high": 11.42,
+      "low": 10.755,
+      "close": 11.25,
+      "volume": 19831600
     }
   ]
 }
