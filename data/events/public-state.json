@@ -1,159 +1,239 @@
 {
   "BTC-USD": {
     "bar": {
-      "date": "2026-12-12",
-      "close": 47684.5898
+      "date": "2026-12-22",
+      "close": 45569.2188
     }
   },
   "GC=F": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 3743.7
+      "date": "2026-12-21",
+      "close": 3637.1001
     }
   },
   "^GSPC": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 7066.1699
+      "date": "2026-12-21",
+      "close": 7349.1602
     }
   },
   "^NDX": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 26312.8496
+      "date": "2026-12-21",
+      "close": 27897.916
     }
   },
   "AAPL": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 338.65
+      "date": "2026-12-21",
+      "close": 342.01
     },
-    "trailingPE": 37.711582
+    "trailingPE": 37.054173
   },
   "TSLA": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 349.17
+      "date": "2026-12-21",
+      "close": 391.54
     },
-    "trailingPE": 387.9667
+    "trailingPE": 412.14737
   },
   "GOOG": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 264.8
+      "date": "2026-12-21",
+      "close": 285.87
     },
-    "trailingPE": 14.017999
+    "trailingPE": 14.750774
   },
   "NVDA": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 127.53
+      "date": "2026-12-21",
+      "close": 141.44
     },
-    "trailingPE": 13.6981735
+    "trailingPE": 14.825996
   },
   "AMZN": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 252.39
+      "date": "2026-12-21",
+      "close": 269.62
     },
-    "trailingPE": 20.07876
+    "trailingPE": 21.796282
   },
   "MSFT": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 439.91
+      "date": "2026-12-21",
+      "close": 458.76
     },
-    "trailingPE": 22.959812
+    "trailingPE": 23.943634
   },
   "META": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 687.34
+      "date": "2026-12-21",
+      "close": 722.49
     },
-    "trailingPE": 23.4507
+    "trailingPE": 24.649948
   },
   "DUOL": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 166.38
+      "date": "2026-12-21",
+      "close": 177.41
     },
-    "trailingPE": 55.092716
+    "trailingPE": 57.229034
   },
   "ADBE": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 207.89
+      "date": "2026-12-21",
+      "close": 202.61
     },
-    "trailingPE": 11.378762
+    "trailingPE": 10.945975
   },
   "AMD": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 420.28
+      "date": "2026-12-21",
+      "close": 504.94
     },
-    "trailingPE": 89.80342
+    "trailingPE": 107.893166
   },
   "BABA": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 87.22
+      "date": "2026-12-21",
+      "close": 84.72
     },
-    "trailingPE": 12.883309
+    "trailingPE": 12.58841
   },
   "LMT": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 610.34
+      "date": "2026-12-21",
+      "close": 609.81
     },
-    "trailingPE": 21.674007
+    "trailingPE": 20.99174
   },
   "BA": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 159.87
+      "date": "2026-12-21",
+      "close": 161.18
     },
-    "trailingPE": 16.498453
+    "trailingPE": 15.709551
   },
   "TM": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 209.44
+      "date": "2026-12-21",
+      "close": 217.56
     },
-    "trailingPE": 9.550387
+    "trailingPE": 9.734228
   },
   "V": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 429.4
+      "date": "2026-12-21",
+      "close": 432.7
     },
-    "trailingPE": 34.853897
+    "trailingPE": 34.75502
   },
   "MA": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 661.33
+      "date": "2026-12-21",
+      "close": 658.99
     },
-    "trailingPE": 34.606487
+    "trailingPE": 34.48404
   },
   "NFLX": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 61.89
+      "date": "2026-12-21",
+      "close": 63.07
     },
-    "trailingPE": 17.887283
+    "trailingPE": 17.917614
   },
   "RDDT": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 94.78
+      "date": "2026-12-21",
+      "close": 113.44
     },
-    "trailingPE": 19.342857
+    "trailingPE": 23.15102
   },
   "NVO": {
     "bar": {
-      "date": "2026-12-11",
-      "close": 40.67
+      "date": "2026-12-21",
+      "close": 38.14
     },
-    "trailingPE": 10.296202
+    "trailingPE": 9.655696
+  },
+  "GOOGL": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 290.16
+    },
+    "trailingPE": 15.010864
+  },
+  "QBTS": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 10.49
+    }
+  },
+  "FIG": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 14.47
+    }
+  },
+  "INTC": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 59.2
+    }
+  },
+  "KIT.OL": {
+    "bar": {
+      "date": "2026-12-18",
+      "close": 93.8
+    },
+    "trailingPE": 23.857868
+  },
+  "KOG.OL": {
+    "bar": {
+      "date": "2026-12-18",
+      "close": 382.8
+    },
+    "trailingPE": 60.167423
+  },
+  "KMAR.OL": {
+    "bar": {
+      "date": "2026-12-18",
+      "close": 62.38
+    },
+    "trailingPE": 22.014086
+  },
+  "NOVO-B.CO": {
+    "bar": {
+      "date": "2026-12-18",
+      "close": 272.95
+    },
+    "trailingPE": 10.576697
+  },
+  "ORCL": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 120.98
+    },
+    "trailingPE": 20.574831
+  },
+  "RGTI": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 12.78
+    }
+  },
+  "NOW": {
+    "bar": {
+      "date": "2026-12-21",
+      "close": 78.59
+    },
+    "trailingPE": 56.539566
+  },
+  "SBNOR.OL": {
+    "bar": {
+      "date": "2026-12-18",
+      "close": 202.55
+    },
+    "trailingPE": 9.558754
   }
 }

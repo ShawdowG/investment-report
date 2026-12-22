@@ -1,6 +1,6 @@
 {
   "symbol": "GOOG",
-  "generatedAt": "2026-12-19T01:33:57.150702+00:00",
+  "generatedAt": "2026-12-22T03:27:45.790349+00:00",
   "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
   "industry": "Internet Content & Information",
   "sector": "Communication Services",
@@ -10,10 +10,10 @@
   "city": "Mountain View",
   "state": "CA",
   "metrics": {
-    "trailingPE": 14.548824,
-    "forwardPE": 18.083115,
-    "priceToBook": 5.1934905,
-    "enterpriseToEbitda": 17.942,
+    "trailingPE": 14.750774,
+    "forwardPE": 18.564928,
+    "priceToBook": 5.328822,
+    "enterpriseToEbitda": 18.423,
     "dividendYield": 0.32,
     "payoutRatio": 0.044899996,
     "profitMargins": 0.50031,
@@ -21,12 +21,12 @@
     "returnOnAssets": 0.12743,
     "returnOnEquity": 0.44286,
     "beta": 1.197,
-    "trailingEps": 19.15,
+    "trailingEps": 19.38,
     "exDividendDate": "2026-12-07"
   },
   "analyst": {
     "recommendationMean": 1.43548,
-    "targetMeanPrice": 388.625
+    "targetMeanPrice": 389.2
   },
   "calendar": {
     "earningsDate": "2027-02-03",
