@@ -26,5 +26,19 @@
       "data/quotes/META.json"
     ],
     "summary": "Daily close moved from 649.34 to 687.34 (+5.9%)."
+  },
+  {
+    "id": "evt_aebc2375b8d6877c",
+    "symbol": "GOOGL",
+    "type": "valuation-change",
+    "date": "2026-12-23",
+    "observedAt": "2026-12-23T02:48:50.968289Z",
+    "title": "GOOGL trailing P/E crossed below 15",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/GOOGL.json"
+    ],
+    "summary": "Trailing P/E changed from 15.0109 to 14.9984."
   }
 ]
