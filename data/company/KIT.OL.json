@@ -1,6 +1,6 @@
 {
   "symbol": "KIT.OL",
-  "generatedAt": "2026-12-23T02:48:50.968289+00:00",
+  "generatedAt": "2026-12-24T02:53:20.852952+00:00",
   "description": "Kitron ASA operates as an electronics manufacturing services provider in Norway, Sweden, Denmark, Lithuania, Germany, Poland, the Czech Republic, India, China, Malaysia, and the United States. The company manufactures and sells electronics that are embedded in the customer's own products; and box-built electronic products. It also provides electronics manufacturing services, including automated assembly of printed circuit boards and higher-level system integration; development services, such as product development, product management, and re-engineering services; and industrialization services, including prototype manufacturing, evaluation of new products, component engineering and database, test development, design and build of high-level assembly lines, and environmental durability testing. In addition, the company offers sourcing and procurement services; logistics and distribution; redesign, repair, and maintenance; product deployment services; cable harness manufacturing and components analysis; and resilience testing services. It markets its services to the connectivity, electrification, industry, medical devices, and defense/aerospace sectors. The company was founded in 1962 and is headquartered in Billingstad, Norway.",
   "industry": "Electronic Components",
   "sector": "Technology",
@@ -9,10 +9,10 @@
   "employees": 3241,
   "city": "Billingstad",
   "metrics": {
-    "trailingPE": 24.539474,
-    "forwardPE": 19.028822,
-    "priceToBook": 5.110676,
-    "enterpriseToEbitda": 171.045,
+    "trailingPE": 24.187819,
+    "forwardPE": 19.44715,
+    "priceToBook": 5.2230287,
+    "enterpriseToEbitda": 174.798,
     "dividendYield": 0.75,
     "payoutRatio": 0.1676,
     "profitMargins": 0.071100004,
@@ -20,12 +20,12 @@
     "returnOnAssets": 0.08153,
     "returnOnEquity": 0.25737,
     "beta": 0.988,
-    "trailingEps": 3.8,
+    "trailingEps": 3.94,
     "exDividendDate": "2026-04-27"
   },
   "analyst": {
     "recommendationMean": 1.83333,
-    "targetMeanPrice": 106.322495
+    "targetMeanPrice": 106.25714
   },
   "calendar": {
     "earningsDate": "2027-02-11",

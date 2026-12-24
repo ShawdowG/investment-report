@@ -1,14 +1,14 @@
 {
   "symbol": "RDDT",
   "meta": {
-    "generatedAt": "2026-12-23T02:48:50.968289+00:00",
+    "generatedAt": "2026-12-24T02:53:20.852952+00:00",
     "name": "Reddit, Inc.",
     "currency": "USD",
     "exchange": "NYQ",
     "sector": "Communication Services",
     "industry": "Internet Content & Information",
-    "marketCap": 22057097216.0,
-    "peRatio": 23.312244,
+    "marketCap": 22294601728.0,
+    "peRatio": 23.563265,
     "dividendYield": 0.0
   },
   "daily": [
@@ -5539,6 +5539,14 @@
       "low": 110.11,
       "close": 113.44,
       "volume": 5609100
+    },
+    {
+      "date": "2026-12-22",
+      "open": 111.495,
+      "high": 116.67,
+      "low": 110.38,
+      "close": 114.23,
+      "volume": 4391600
     }
   ]
 }

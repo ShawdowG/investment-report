@@ -28,6 +28,34 @@
     "summary": "Daily close moved from 649.34 to 687.34 (+5.9%)."
   },
   {
+    "id": "evt_ffcd7b44f5fb40b0",
+    "symbol": "QBTS",
+    "type": "price-move",
+    "date": "2026-12-22",
+    "observedAt": "2026-12-24T02:53:20.852952Z",
+    "title": "QBTS fell 10.6% on 2026-12-22",
+    "importance": "high",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/QBTS.json"
+    ],
+    "summary": "Daily close moved from 10.49 to 9.38 (-10.6%)."
+  },
+  {
+    "id": "evt_65171e223e1db568",
+    "symbol": "RGTI",
+    "type": "price-move",
+    "date": "2026-12-22",
+    "observedAt": "2026-12-24T02:53:20.852952Z",
+    "title": "RGTI fell 10.9% on 2026-12-22",
+    "importance": "high",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/RGTI.json"
+    ],
+    "summary": "Daily close moved from 12.78 to 11.39 (-10.9%)."
+  },
+  {
     "id": "evt_aebc2375b8d6877c",
     "symbol": "GOOGL",
     "type": "valuation-change",
@@ -40,5 +68,19 @@
       "data/company/GOOGL.json"
     ],
     "summary": "Trailing P/E changed from 15.0109 to 14.9984."
+  },
+  {
+    "id": "evt_2b2d58c18dc51411",
+    "symbol": "NVDA",
+    "type": "valuation-change",
+    "date": "2026-12-24",
+    "observedAt": "2026-12-24T02:53:20.852952Z",
+    "title": "NVDA trailing P/E crossed above 15",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/NVDA.json"
+    ],
+    "summary": "Trailing P/E changed from 14.493 to 15.857."
   }
 ]
