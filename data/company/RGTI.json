@@ -1,6 +1,6 @@
 {
   "symbol": "RGTI",
-  "generatedAt": "2026-12-24T02:53:20.852952+00:00",
+  "generatedAt": "2026-12-25T02:43:52.662094+00:00",
   "description": "Rigetti Computing, Inc., through its subsidiaries, builds and operates quantum computers and the superconducting quantum processors the United States, the United Kingdom, rest of Europe, Asia, and internationally. The company offers quantum processing units (QPUs) and quantum computing systems to provide access to quantum computing systems through the cloud in the form of quantum computing as a service (QCaaS). It provides Novera, a 9-qubit chip QPU that features tunable couplers for fast two-qubit operations and a 5-qubit chip for testing single-qubit operations; Novera QPU that is based in fourth generation Ankaa-class architecture; 36-qubit Cepheus-1-36Q system, a multi-chip quantum computer; and 84-qubit Ankaa-3 quantum computer. The company also sells access to its quantum computers through QCaaS. In addition, the company offers Rigetti quantum cloud services, a platform that provides support for various range of programming capabilities, public or private clouds integration, and connectivity, as well as quantum operating system software that supports public and private cloud architectures. Further, it offers QCS Outpost, a distributed software environment for operating, administering, and monitoring the overall system; Rigetti Foundry Services that delivers superconducting quantum chips to advance and accelerate quantum information science and technology research and development; and professional services, such as algorithm development, benchmarking, quantum application...",
   "industry": "Computer Hardware",
   "sector": "Technology",
@@ -10,16 +10,16 @@
   "city": "Berkeley",
   "state": "CA",
   "metrics": {
-    "forwardPE": -48.6758,
-    "priceToBook": 6.742568,
-    "enterpriseToEbitda": -33.383,
+    "forwardPE": -49.223743,
+    "priceToBook": 6.818469,
+    "enterpriseToEbitda": -33.802,
     "dividendYield": 0.0,
     "profitMargins": 0.0,
     "operatingMargins": -8.56644,
     "returnOnAssets": -0.10943,
     "returnOnEquity": -0.08939,
     "beta": 2.229,
-    "trailingEps": -0.26
+    "trailingEps": -0.29
   },
   "analyst": {
     "recommendationMean": 1.92857,

@@ -82,5 +82,61 @@
       "data/company/NVDA.json"
     ],
     "summary": "Trailing P/E changed from 14.493 to 15.857."
+  },
+  {
+    "id": "evt_9e5f0143428560ba",
+    "symbol": "GOOG",
+    "type": "valuation-change",
+    "date": "2026-12-25",
+    "observedAt": "2026-12-25T02:43:52.662094Z",
+    "title": "GOOG trailing P/E crossed above 15",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/GOOG.json"
+    ],
+    "summary": "Trailing P/E changed from 14.7317 to 15.0939."
+  },
+  {
+    "id": "evt_14febec0ae186083",
+    "symbol": "GOOGL",
+    "type": "valuation-change",
+    "date": "2026-12-25",
+    "observedAt": "2026-12-25T02:43:52.662094Z",
+    "title": "GOOGL trailing P/E crossed above 15",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/GOOGL.json"
+    ],
+    "summary": "Trailing P/E changed from 14.9726 to 15.3116."
+  },
+  {
+    "id": "evt_21d8c2ed358a2327",
+    "symbol": "KIT.OL",
+    "type": "valuation-change",
+    "date": "2026-12-25",
+    "observedAt": "2026-12-25T02:43:52.662094Z",
+    "title": "KIT.OL trailing P/E crossed above 25",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/KIT.OL.json"
+    ],
+    "summary": "Trailing P/E changed from 24.1878 to 25.0789."
+  },
+  {
+    "id": "evt_a7df0c90eab81642",
+    "symbol": "META",
+    "type": "valuation-change",
+    "date": "2026-12-25",
+    "observedAt": "2026-12-25T02:43:52.662094Z",
+    "title": "META trailing P/E crossed above 25",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/META.json"
+    ],
+    "summary": "Trailing P/E changed from 24.9137 to 25.1412."
   }
 ]

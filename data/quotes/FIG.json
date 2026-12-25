@@ -1,13 +1,13 @@
 {
   "symbol": "FIG",
   "meta": {
-    "generatedAt": "2026-12-24T02:53:20.852952+00:00",
+    "generatedAt": "2026-12-25T02:43:52.662094+00:00",
     "name": "Figma, Inc.",
     "currency": "USD",
     "exchange": "NYQ",
     "sector": "Technology",
     "industry": "Software - Application",
-    "marketCap": 7557800448.0,
+    "marketCap": 7568513024.0,
     "dividendYield": 0.0
   },
   "daily": [
@@ -2826,6 +2826,22 @@
       "low": 14.0,
       "close": 14.28,
       "volume": 12498800
+    },
+    {
+      "date": "2026-12-23",
+      "open": 14.22,
+      "high": 14.22,
+      "low": 13.855,
+      "close": 14.11,
+      "volume": 10546100
+    },
+    {
+      "date": "2026-12-24",
+      "open": 14.14,
+      "high": 14.46,
+      "low": 14.095,
+      "close": 14.13,
+      "volume": 3464600
     }
   ]
 }

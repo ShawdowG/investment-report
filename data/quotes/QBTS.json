@@ -1,13 +1,13 @@
 {
   "symbol": "QBTS",
   "meta": {
-    "generatedAt": "2026-12-24T02:53:20.852952+00:00",
+    "generatedAt": "2026-12-25T02:43:52.662094+00:00",
     "name": "D-Wave Quantum Inc.",
     "currency": "USD",
     "exchange": "NMS",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "marketCap": 3407265024.0,
+    "marketCap": 3488978432.0,
     "dividendYield": 0.0
   },
   "daily": [
@@ -12122,6 +12122,22 @@
       "low": 9.34,
       "close": 9.38,
       "volume": 17555600
+    },
+    {
+      "date": "2026-12-23",
+      "open": 9.33,
+      "high": 9.46,
+      "low": 8.882,
+      "close": 8.965,
+      "volume": 13308700
+    },
+    {
+      "date": "2026-12-24",
+      "open": 8.91,
+      "high": 9.378,
+      "low": 8.83,
+      "close": 9.18,
+      "volume": 8056500
     }
   ]
 }
