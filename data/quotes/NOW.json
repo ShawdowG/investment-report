@@ -1,33 +1,17 @@
 {
   "symbol": "NOW",
   "meta": {
-    "generatedAt": "2026-12-26T02:33:45.377965+00:00",
+    "generatedAt": "2026-12-29T04:22:21.934917+00:00",
     "name": "ServiceNow, Inc.",
     "currency": "USD",
     "exchange": "NYQ",
     "sector": "Technology",
     "industry": "Software - Application",
-    "marketCap": 83303219200.0,
-    "peRatio": 57.74101,
+    "marketCap": 82638954496.0,
+    "peRatio": 57.28058,
     "dividendYield": 0.0
   },
   "daily": [
-    {
-      "date": "2016-12-27",
-      "open": 15.202,
-      "high": 15.48,
-      "low": 15.2,
-      "close": 15.376,
-      "volume": 2743500
-    },
-    {
-      "date": "2016-12-28",
-      "open": 15.352,
-      "high": 15.41,
-      "low": 15.028,
-      "close": 15.044,
-      "volume": 4892000
-    },
     {
       "date": "2016-12-29",
       "open": 15.034,
@@ -20115,6 +20099,14 @@
       "low": 78.5,
       "close": 80.26,
       "volume": 6882600
+    },
+    {
+      "date": "2026-12-28",
+      "open": 78.7,
+      "high": 80.09,
+      "low": 78.6,
+      "close": 79.62,
+      "volume": 10959800
     }
   ]
 }

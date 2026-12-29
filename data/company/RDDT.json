@@ -1,6 +1,6 @@
 {
   "symbol": "RDDT",
-  "generatedAt": "2026-12-26T02:33:45.377965+00:00",
+  "generatedAt": "2026-12-29T04:22:21.934917+00:00",
   "description": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.",
   "industry": "Internet Content & Information",
   "sector": "Communication Services",
@@ -10,10 +10,10 @@
   "city": "San Francisco",
   "state": "CA",
   "metrics": {
-    "trailingPE": 23.524488,
-    "forwardPE": 12.66649,
-    "priceToBook": 6.2150207,
-    "enterpriseToEbitda": 20.819,
+    "trailingPE": 22.873468,
+    "forwardPE": 12.315955,
+    "priceToBook": 6.0430255,
+    "enterpriseToEbitda": 20.153,
     "dividendYield": 0.0,
     "payoutRatio": 0.0,
     "profitMargins": 0.32105,

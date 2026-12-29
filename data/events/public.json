@@ -138,5 +138,75 @@
       "data/company/META.json"
     ],
     "summary": "Trailing P/E changed from 24.9137 to 25.1412."
+  },
+  {
+    "id": "evt_1244723a86fe18b1",
+    "symbol": "QBTS",
+    "type": "price-move",
+    "date": "2026-12-28",
+    "observedAt": "2026-12-29T04:22:21.934917Z",
+    "title": "QBTS fell 5.0% on 2026-12-28",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/QBTS.json"
+    ],
+    "summary": "Daily close moved from 9.18 to 8.72 (-5.0%)."
+  },
+  {
+    "id": "evt_40549713004dbcf2",
+    "symbol": "RGTI",
+    "type": "price-move",
+    "date": "2026-12-28",
+    "observedAt": "2026-12-29T04:22:21.934917Z",
+    "title": "RGTI fell 5.1% on 2026-12-28",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/RGTI.json"
+    ],
+    "summary": "Daily close moved from 10.78 to 10.23 (-5.1%)."
+  },
+  {
+    "id": "evt_304eacdd9d333c9a",
+    "symbol": "GOOG",
+    "type": "valuation-change",
+    "date": "2026-12-29",
+    "observedAt": "2026-12-29T04:22:21.934917Z",
+    "title": "GOOG trailing P/E crossed below 15",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/GOOG.json"
+    ],
+    "summary": "Trailing P/E changed from 15.0939 to 14.9222."
+  },
+  {
+    "id": "evt_4d1172fb0876e496",
+    "symbol": "KIT.OL",
+    "type": "valuation-change",
+    "date": "2026-12-29",
+    "observedAt": "2026-12-29T04:22:21.934917Z",
+    "title": "KIT.OL trailing P/E crossed below 25",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/KIT.OL.json"
+    ],
+    "summary": "Trailing P/E changed from 25.0789 to 24.5178."
+  },
+  {
+    "id": "evt_008e33969b2670d3",
+    "symbol": "META",
+    "type": "valuation-change",
+    "date": "2026-12-29",
+    "observedAt": "2026-12-29T04:22:21.934917Z",
+    "title": "META trailing P/E crossed below 25",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/company/META.json"
+    ],
+    "summary": "Trailing P/E changed from 25.1412 to 24.8758."
   }
 ]
