@@ -236,5 +236,19 @@
       "data/company/NVDA.json"
     ],
     "summary": "Trailing P/E changed from 15.0494 to 14.6799."
+  },
+  {
+    "id": "evt_6ac2a022cff12b1f",
+    "symbol": "RGTI",
+    "type": "price-move",
+    "date": "2026-12-31",
+    "observedAt": "2027-01-01T03:04:59.533846Z",
+    "title": "RGTI fell 5.4% on 2026-12-31",
+    "importance": "medium",
+    "sourceCount": 1,
+    "sourceRefs": [
+      "data/quotes/RGTI.json"
+    ],
+    "summary": "Daily close moved from 10.47 to 9.9 (-5.4%)."
   }
 ]

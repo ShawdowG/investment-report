@@ -1,6 +1,6 @@
 {
   "symbol": "SBNOR.OL",
-  "generatedAt": "2026-12-31T02:58:07.902397+00:00",
+  "generatedAt": "2027-01-01T03:04:59.533846+00:00",
   "description": "Sparebanken Norge, a financial services company, provides banking and financing services. The company is involved in investment banking; trading in securities for professional investors; leasing and selling mortgage loans; and real estate agency business. It serves retail and commercial markets, as well as the public sector in Southern, Western, and Eastern Norway. Sparebanken Norge was founded in 1823 and is headquartered in Bergen, Norway.",
   "industry": "Banks - Regional",
   "sector": "Financial Services",
@@ -12,7 +12,7 @@
     "trailingPE": 9.57427,
     "forwardPE": 12.134897,
     "priceToBook": 0.72812116,
-    "dividendYield": 5.79,
+    "dividendYield": 5.8,
     "payoutRatio": 0.7581,
     "profitMargins": 0.54097,
     "operatingMargins": 0.67137,
@@ -23,7 +23,6 @@
     "exDividendDate": "2026-03-27"
   },
   "analyst": {
-    "recommendationMean": 2.5,
     "targetMeanPrice": 223.0
   },
   "calendar": {
